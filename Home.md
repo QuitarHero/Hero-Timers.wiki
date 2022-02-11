@@ -32,7 +32,7 @@
 
 
 <!-- ==================== SPIRIT VALE ================================================================= -->
-<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Spirit Vale</h2>
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Spirit Vale</h2>
 
 <h3>Sabetha the Saboteur</h3>
 
@@ -51,7 +51,7 @@
 
 
 <!-- ==================== SALVATION PASS ============================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Salvation Pass</h2>
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Salvation Pass</h2>
 
 <!-- ========== Slothasor ========== -->
 <h3>Slothasor</h3>
@@ -85,7 +85,7 @@
 
 
 <!-- ==================== STRONGHOLD OF THE FAITHFUL ================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Stronghold of the Faithful</h2>
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Stronghold of the Faithful</h2>
 
 <!-- ========== Xera ========== -->
 <h3>Xera</h3>
@@ -111,7 +111,7 @@
 
 
 <!-- ==================== BASTION OF THE PENITENT ====================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Bastion of the Penitent</h2>
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Bastion of the Penitent</h2>
 
 <!-- ========== Cairn ========== -->
 <h3>Cairn</h3>
@@ -155,7 +155,7 @@
 
 
 <!-- ==================== HALL OF CHAINS =============================================================== -->
-<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Hall of Chains</h2>
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Hall of Chains</h2>
 
 <!-- ========== Dhuum ========== -->
 <h3>Dhuum</h3>
@@ -189,7 +189,7 @@
 
 
 <!-- ==================== MYTHWRIGHT GAMBIT ============================================================ -->
-<h2><img src="https://wiki.guildwars2.com/images/1/1f/Spirit_Vale_%28achievements%29.png" width="30" height="30"> Mythwright Gambit</h2>
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Mythwright Gambit</h2>
 
 <!-- ========== Twin Largos ========== -->
 <h3>Twin Largos</h3>
