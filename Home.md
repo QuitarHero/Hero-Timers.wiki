@@ -1,40 +1,95 @@
 <h1>Timers</h1>
 
-<h3>Raids</h3>
+in editing progress, ignore until this message goes away.
 
-> 1. [**Spirit Vale**](https://github.com/QuitarHero/Hero-Timers/wiki#-spirit-vale)    
-> a. [Sabetha the Saboteur](https://github.com/QuitarHero/Hero-Timers/wiki#sabetha-the-saboteur)    
-> 2. [**Salvation Pass**](https://github.com/QuitarHero/Hero-Timers/wiki#-salvation-pass)    
-> a. [Slothasor](https://github.com/QuitarHero/Hero-Timers/wiki#slothasor)    
-> b. [Bandit Trio](https://github.com/QuitarHero/Hero-Timers/wiki#bandit-trio)    
-> c. [Matthias](https://github.com/QuitarHero/Hero-Timers/wiki#matthias)    
-> 3. [**Stronghold of the Faithful**](https://github.com/QuitarHero/Hero-Timers/wiki#-stronghold-of-the-faithful)    
-> a. [Xera](https://github.com/QuitarHero/Hero-Timers/wiki#xera)    
-> 4. [**Bastion of the Penitent**](https://github.com/QuitarHero/Hero-Timers/wiki#-bastion-of-the-penitent)    
-> a. [Cairn the Indomitable](https://github.com/QuitarHero/Hero-Timers/wiki#cairn)    
-> b. [Mursaat Overseer](https://github.com/QuitarHero/Hero-Timers/wiki#mursaat-overseer)    
-> c. [Samarog](https://github.com/QuitarHero/Hero-Timers/wiki#samarog)     
-> 5. [**Hall of Chains**](https://github.com/QuitarHero/Hero-Timers/wiki#-hall-of-chains)    
-> a. [Dhuum](https://github.com/QuitarHero/Hero-Timers/wiki#dhuum)    
-> 6. [**Mythwright Gambit**](https://github.com/QuitarHero/Hero-Timers/wiki#-mythwright-gambit)    
-> a. [Twin Largos](https://github.com/QuitarHero/Hero-Timers/wiki#twin-largos)    
-> b. [Qadim](https://github.com/QuitarHero/Hero-Timers/wiki#qadim)     
+> ### Contents
+> 1. [Description]()    
+> 1. [Installation]()    
+> 1. [Developer Notes]()    
+> 1. [Strikes]()    
+> 4.1. [Kaineng Overlook]()    
+> 1. [Raids]()    
+> 5.1. [Sabetha the Saboteur](https://github.com/QuitarHero/Hero-Timers/wiki#sabetha-the-saboteur)    
+> 5.2. [Slothasor](https://github.com/QuitarHero/Hero-Timers/wiki#slothasor)    
+> 5.3. [Bandit Trio](https://github.com/QuitarHero/Hero-Timers/wiki#bandit-trio)    
+> 5.4. [Matthias](https://github.com/QuitarHero/Hero-Timers/wiki#matthias)    
+> 5.5. [Xera](https://github.com/QuitarHero/Hero-Timers/wiki#xera)    
+> 5.6. [Cairn the Indomitable](https://github.com/QuitarHero/Hero-Timers/wiki#cairn)    
+> 5.7. [Mursaat Overseer](https://github.com/QuitarHero/Hero-Timers/wiki#mursaat-overseer)    
+> 5.8. [Samarog](https://github.com/QuitarHero/Hero-Timers/wiki#samarog)     
+> 5.9. [Dhuum](https://github.com/QuitarHero/Hero-Timers/wiki#dhuum)    
+> 5.10. [Twin Largos](https://github.com/QuitarHero/Hero-Timers/wiki#twin-largos)    
+> 5.11. [Qadim](https://github.com/QuitarHero/Hero-Timers/wiki#qadim)     
 
+<h2>Description</h2>
 
+Timers are a combination of alerts, warnings, markers, and trails that show up at varying timestamps throughout a combat encounter. They are used by  [Blish HUD](https://github.com/blish-hud)'s Timer Module. Timers can automatically start upon getting into combat, or when entering a specific area.    
+
+- <b>Alerts</b> are notifications that do not have a countdown displayed. They are most commonly used to display an ongoing threat, mechanic, or otherwise relevant information.    
+- <b>Warnings</b> are notifications that do have a countdown displayed. They are most commonly used to display how long until a threat or mechanic happens, or how long it takes to complete.    
+- <b>Markers</b> are icons that exist within the game space. They are most commonly used to provide locational information that an Alert or Warning can not.    
+- <b>Trails</b> are textured lines from the player's dynamic position to another specified position. They are most commonly used to provide a directional aide for relevant mechanics.
+
+<h2>Installation</h2>
+
+1. Download the latest [release](https://github.com/QuitarHero/Hero-Timers/releases).    
+2. Place the `.zip` in `Documents/Guild Wars 2/addons/blishhud/timers`.    
+By default, there is no need to extract the file; it works as intended in its `.zip` format. If you'd like to change or edit any timer, you can extract the `.zip` in the `/timers` directory.    
+3. Reload the Timer Module.
 
 <h2>Developer Notes</h2>
 
-- Some of the more complex timers (Xera, Qadim) may not reset properly. If that happens, simply toggle off/on the timer after a wipe to completely reset it.
-
+- Some of the more complex timers (Xera, Qadim) may not reset properly. If that happens, simply toggle off/on the timer after a wipe to completely reset it.    
 - Some timers are not listed below (like SH Pushing, Deimos, Dhuum Shackles, and AC's Graveling Spawns). These are hot-key timers that are not currently implemented well with the module. They are fully functional and *should* work by pressing `RightAlt` in combat with the respective boss, with the exception of Deimos' Unnatural Signet, which works with `LeftAlt`. If you want to use the timers but don't like the current hotkeys, you'll need to change it in their respective `.bhtimer` files.
 
+<!-- ==================== STRIKES ================================================================= -->
+<h1>Strikes</h1>
 
+<!-- ==================== KAINENG OVERLOOK ================================================================= -->
+<h2><img src="https://assets.gw2dat.com/2271016.png" width="30" height="30"> Kaineng Overlook</h2>
 
+This is an <b>Automatic</b> timer, beginning when you <i>enter</i> Minister Li's platform. Trio and Duo Phases are activated when Minister Li throws the group back to the main platform, and Minister Li's timers are activated when re-entering his platform. Due to the fact that the timer relies on <i>your entry</i> into an area, Minister Li's timers may be inaccurate if you are either not the first to arrive, or don't go up with the group. The Trio and Duo Phases are unaffected by this, as everyone enters the main platform at the same time.    
+This timer details all static information related to the fight.
 
-<!-- ==================== SPIRIT VALE ================================================================= -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Spirit Vale</h2>
+<h3>Minister Li</h3>
 
-<h3>Sabetha the Saboteur</h3>
+- A Warning for Dragon Slash: Wave.
+- A Warning for Dragon Slash: Rush.
+- Markers for the next location Minister Li will Rush to in Phases 2 and 3.
+- Warnings for Dragon Slash: Burst.
+- An Alert before the Spread mechanic.
+- A Warning for the Spread mechanic.
+- A Warning for the Shared Destruction mechanic.
+
+<h3>Trio Phase</h3>
+
+- A Warning for the initial boss spawns.
+- A Warning for The Enforcer's Rushing Justice and its duration.
+- A Warning for The Enforcer's Booming Command's duration.
+- Markers for The Enforcer's Rushing Justice. These show up 15 seconds before he arrives, with lines and numbers accordingly.
+- A Warning for The Enforcer's Heaven's Palm and its duration.
+- A Warning for The Mindblade's Storm of Swords and it's charge-up time.
+- A Warning for The Ritualist's Volatile Expulsion and it's duration.
+
+<h3>Duo Phase</h3>
+
+- A Warning for the initial boss spawns.
+- A Warning for The Mech Rider's Pushback + Mines attack and its duration.
+- A Warning for The Mech Rider's Jade Buster Cannon, charge-up time, and it's duration.
+- Warnings for The Mech Rider's Explosive Uppercut.
+- A Warning for The Sniper's teleports, both to and from the arena.
+- A Warning for the Spread mechanic.
+- A Warning for Shared Destruction.
+- A Warning for The Sniper's Jade Ricochet attack.
+- A Warning for The Sniper's Jade Laser Shot attack.
+
+<!-- ==================== RAIDS ================================================================= -->
+<h1>Raids</h1>
+
+<!-- ==================== SABETHA THE SABOTEUR ================================================================= -->
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Sabetha the Saboteur</h2>
+
+These are <b>Automatic</b> timers, beginning when you enter Sabetha's initial threat range. Because this does not start by combat start, make sure that you and your group enter together. Sabetha's initial threat range can be seen with my [Marker Pack](https://github.com/QuitarHero/Heros-Marker-Pack). 
 
 <h4>All Cannons</h4>
 
