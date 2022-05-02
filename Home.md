@@ -5,7 +5,7 @@
 > 1. [Installation](https://github.com/QuitarHero/Hero-Timers/wiki#installation)    
 > 1. [Developer Notes](https://github.com/QuitarHero/Hero-Timers/wiki#developer-notes)    
 > 1. [Strikes](https://github.com/QuitarHero/Hero-Timers/wiki#strikes)    
-> 4.1. [Kaineng Overlook](https://github.com/QuitarHero/Hero-Timers/wiki#kaineng-overlook)    
+> 4.1. [Kaineng Overlook](https://github.com/QuitarHero/Hero-Timers/wiki#-kaineng-overlook)    
 > 1. [Raids](https://github.com/QuitarHero/Hero-Timers/wiki#raids)    
 > 5.1. [Sabetha the Saboteur](https://github.com/QuitarHero/Hero-Timers/wiki#sabetha-the-saboteur)    
 > 5.2. [Slothasor](https://github.com/QuitarHero/Hero-Timers/wiki#slothasor)    
@@ -160,7 +160,7 @@ These are <b>Automatic</b> timers, beginning when you enter combat. There are tw
 - A Marker for where to stand when agonized.
 
 <!-- ==================== MURSAAT OVERSEER ====================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30">Mursaat Overseer</h2>
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Mursaat Overseer</h2>
 
 These are <b>Automatic</b> timers, beginning when you enter combat.
 
