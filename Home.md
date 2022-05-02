@@ -12,7 +12,7 @@
 > 5.3. [Bandit Trio](https://github.com/QuitarHero/Hero-Timers/wiki#-bandit-trio)    
 > 5.4. [Matthias](https://github.com/QuitarHero/Hero-Timers/wiki#-matthias)    
 > 5.5. [Xera](https://github.com/QuitarHero/Hero-Timers/wiki#-xera)    
-> 5.6. [Cairn the Indomitable](https://github.com/QuitarHero/Hero-Timers/wiki#-cairn)    
+> 5.6. [Cairn the Indomitable](https://github.com/QuitarHero/Hero-Timers/wiki#-cairn-the-indomitable)    
 > 5.7. [Mursaat Overseer](https://github.com/QuitarHero/Hero-Timers/wiki#-mursaat-overseer)    
 > 5.8. [Samarog](https://github.com/QuitarHero/Hero-Timers/wiki#-samarog)     
 > 5.9. [Dhuum](https://github.com/QuitarHero/Hero-Timers/wiki#-dhuum)    
