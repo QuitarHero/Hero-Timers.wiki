@@ -1,14 +1,12 @@
 <h1>Timers</h1>
 
-in editing progress, ignore until this message goes away.
-
 > ### Contents
-> 1. [Description]()    
-> 1. [Installation]()    
-> 1. [Developer Notes]()    
-> 1. [Strikes]()    
-> 4.1. [Kaineng Overlook]()    
-> 1. [Raids]()    
+> 1. [Description](https://github.com/QuitarHero/Hero-Timers/wiki#description)    
+> 1. [Installation](https://github.com/QuitarHero/Hero-Timers/wiki#installation)    
+> 1. [Developer Notes](https://github.com/QuitarHero/Hero-Timers/wiki#developer-notes)    
+> 1. [Strikes](https://github.com/QuitarHero/Hero-Timers/wiki#strikes)    
+> 4.1. [Kaineng Overlook](https://github.com/QuitarHero/Hero-Timers/wiki#kaineng-overlook)    
+> 1. [Raids](https://github.com/QuitarHero/Hero-Timers/wiki#raids)    
 > 5.1. [Sabetha the Saboteur](https://github.com/QuitarHero/Hero-Timers/wiki#sabetha-the-saboteur)    
 > 5.2. [Slothasor](https://github.com/QuitarHero/Hero-Timers/wiki#slothasor)    
 > 5.3. [Bandit Trio](https://github.com/QuitarHero/Hero-Timers/wiki#bandit-trio)    
@@ -23,7 +21,7 @@ in editing progress, ignore until this message goes away.
 
 <h2>Description</h2>
 
-Timers are a combination of alerts, warnings, markers, and trails that show up at varying timestamps throughout a combat encounter. They are used by  [Blish HUD](https://github.com/blish-hud)'s Timer Module. Timers can automatically start upon getting into combat, or when entering a specific area.    
+Timers are a combination of alerts, warnings, markers, and/or trails that show up at varying timestamps throughout a combat encounter. They are used by  [Blish HUD](https://github.com/blish-hud)'s Timer Module. Timers can automatically start upon getting into combat, or when entering a specific area.    
 
 - <b>Alerts</b> are notifications that do not have a countdown displayed. They are most commonly used to display an ongoing threat, mechanic, or otherwise relevant information.    
 - <b>Warnings</b> are notifications that do have a countdown displayed. They are most commonly used to display how long until a threat or mechanic happens, or how long it takes to complete.    
@@ -48,8 +46,7 @@ By default, there is no need to extract the file; it works as intended in its `.
 <!-- ==================== KAINENG OVERLOOK ================================================================= -->
 <h2><img src="https://assets.gw2dat.com/2271016.png" width="30" height="30"> Kaineng Overlook</h2>
 
-This is an <b>Automatic</b> timer, beginning when you <i>enter</i> Minister Li's platform. Trio and Duo Phases are activated when Minister Li throws the group back to the main platform, and Minister Li's timers are activated when re-entering his platform. Due to the fact that the timer relies on <i>your entry</i> into an area, Minister Li's timers may be inaccurate if you are either not the first to arrive, or don't go up with the group. The Trio and Duo Phases are unaffected by this, as everyone enters the main platform at the same time.    
-This timer details all static information related to the fight.
+This is an <b>Automatic</b> timer, beginning when you <i>enter</i> Minister Li's platform. Trio and Duo Phases are activated when Minister Li throws the group back to the main platform, and Minister Li's timers are activated when re-entering his platform. Due to the fact that the timer relies on <i>your entry</i> into an area, Minister Li's timers may be inaccurate if you are either not the first to arrive, or don't go up with the group. The Trio and Duo Phases are unaffected by this, as everyone enters the main platform at the same time.
 
 <h3>Minister Li</h3>
 
@@ -91,173 +88,151 @@ This timer details all static information related to the fight.
 
 These are <b>Automatic</b> timers, beginning when you enter Sabetha's initial threat range. Because this does not start by combat start, make sure that you and your group enter together. Sabetha's initial threat range can be seen with my [Marker Pack](https://github.com/QuitarHero/Heros-Marker-Pack). 
 
-<h4>All Cannons</h4>
+<h3>All Cannons</h3>
 
-- Displays a countdown for the next cannon and to throw during the approximate 5s window.
+- A Warning for each cannon location.    
+- An Alert to throw at the cannon launch pad.
 
-<h4>Specific Cannons</h4>
+<h3>Specific Cannons</h3>
 
-- Displays a countdown to the next cannon the cannoneer has to go to, with a pre-emptive trail to aide finding where it is when it's time to go up.
+- A Warning for each relevant cannon location.    
+- An Alert to go to the cannon launch pad.
+- A Trail leading to each relevant cannon location.
 
-- For 1/3 Cannon (skip south), no South cannon countdowns nor trails will be provided, if your group skips this cannon.
+<!-- ==================== SLOTHASOR ============================================================== -->
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Slothasor</h2>
 
-- For 2/4 Cannon (skip east), no East cannon countdowns nor trails will be provided, if your group skips this cannon.
+This is an <b>Automatic</b> timer, beginning when you enter combat.    
 
+- A Warning for each edible mushroom spawn.    
+- An Alert when an edible mushroom has spawned.    
+- Warnings for Slubling spawns.    
+- Warnings for Volatile Poison.    
+- Alerts when someone has Volatile Poison.
 
+<!-- ==================== BANDIT TRIO ============================================================== -->
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Bandit Trio</h2>
 
-<!-- ==================== SALVATION PASS ============================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Salvation Pass</h2>
+This is an <b>Automatic</b> timer, beginning when you enter combat.
 
-<!-- ========== Slothasor ========== -->
-<h3>Slothasor</h3>
+- A Warning for each Boss spawn.    
+- Warnings when Bandit Saboteurs spawn.    
+- Warnings for Mortars.
 
-- Displays a countdown until the next Mushroom becomes available to eat, with a small warning after it spawns.
+<!-- ==================== MATTHIAS ============================================================== -->
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Matthias</h2>
 
-- Displays a countdown until the next Volatile Poison is put on a player, with a small warning to go put it away from group.
+This is an <b>Automatic</b> timer, beginning when you enter combat.
 
-- Displays a countdown for each Slubling group spawn throughout the fight.
+- Warnings for Corruption applications.    
+- An Alert for Corruption locations.    
+  \*Optional: Markers for corruption locations.    
+  \*Optional: Trails for corruption locations.    
+- Warnings for the first 4 Sacrifices.
 
-<!-- ========== Bandit Trio ========== -->
-<h3>Bandit Trio</h3>
+<!-- ==================== XERA ================================================== -->
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Xera</h2>
 
-- Displays a countdown for each Boss's spawn.
+This is an <b>Automatic</b> timer, beginning when you enter combat.
 
-- Displays a warning whenever a Bandit Saboteur is incoming.
+- Warnings for Gravity Wells.    
+- An Alert to move out of the Gravity Well beforehand.
+- Markers for Gravity Wells and where it's safe.    
+- Warnings for Laser spawns and it's duration.    
+  \*In Phase 1, if the laser is interrupted by reaching 75% either before or after it's spawned, the timer will be inaccurate. This does not affect Phase 2.
+- Markers for tanking locations.    
+  \*Since tanking locations vary depending on the group's breakbar speed, these may become inaccurate over time.
 
-- Displays a warning when Mortars are soon.
+<!-- ==================== CAIRN THE INDOMITABLE ====================================================== -->
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Cairn the Indomitable</h2>
 
-<!-- ========== Matthias ========== -->
-<h3>Matthias</h3>
+These are <b>Automatic</b> timers, beginning when you enter combat. There are two specific agony strategies supported; both can be found in my [Marker Pack](https://github.com/QuitarHero/Heros-Marker-Pack).
 
-- Displays a countdown until the next Corruption is put on a player, with a small warning to go to a specific marker.
+<h3>All Agony</h3>
 
-  - I generally put markers as such: Arrow at SW, Circle at NW, Heart at NE, and Square at SE. Other groups may differ, and since raw directions aren't really used in the fight, if markers differ in your group, treat the warnings as to go where-ever you need to.
+- A Warning for each agony application.    
+- An alert for the agonized player to leave the group.
 
-- Displays a countdown until the next Sacrifice. Only the first four sacrifices are supported.
+<h3>Specific Agony</h3>
 
-- This timer comes in three different flavors; one with trails for corruptions, one with markers for corruptions, and one with neither.
+- A Warning for each agony application.    
+- An Alert to move to your spot.    
+- A Marker for where to stand when agonized.
 
+<!-- ==================== MURSAAT OVERSEER ====================================================== -->
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30">Mursaat Overseer</h2>
 
+These are <b>Automatic</b> timers, beginning when you enter combat.
 
-<!-- ==================== STRONGHOLD OF THE FAITHFUL ================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Stronghold of the Faithful</h2>
+<h3>Dispel</h3>
 
-<!-- ========== Xera ========== -->
-<h3>Xera</h3>
+- A warning for the next Shield to dispel.    
+- An Alert when it's time to Dispel.
 
-<h4>Phase 1</h4>
+<h3>Challenge Mode</h3>
 
-- Displays a countdown until the next Gravity Well spawn, and where to pre-emptively stand.
+- A Warning for Blue Square spawns.    
+- An Alert to move into your Blue Square.
 
-- Displays a countdown until the Laser hits the ground, and when it ends.
+<!-- ==================== SAMAROG ====================================================== -->
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Samarog</h2>
 
-- Displays the first four tanking positions to go to in Phase 1, when relevant.
+These are <b>Automatic</b> timers, beginning when you enter combat.
 
-<h4>Phase 2</h4>
+<h3>Spear Spawns</h3>
 
-- Displays a countdown until the next Gravity Well spawn, and where to pre-emptively stand.
+- A Warning when Spears will spawn.    
+- An Alert when Spears are spawning.
 
-- Displays a countdown until the Laser hits the ground, and when it ends.
+<h3>Challenge Mode</h3>
 
-- Displays the first eight tanking positions to go to in Phase 2, when relevant.
+- Warnings for each of the 12 Spear Spawns.    
+- Markers for the next Spear Spawn location.    
+- Warnings for each of the 10 Spear Returns.    
+- Warnings for each Inevitable Betrayal.
 
-  - *Note: positions may vary after the ~4-5th position depending on CC speed.*
+<!-- ==================== DHUUM =============================================================== -->
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Dhuum</h2>
 
+These are <b>Automatic</b> timers, beginning when you enter combat.
 
+<h3>Boss Attacks</h3>
 
-<!-- ==================== BASTION OF THE PENITENT ====================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Bastion of the Penitent</h2>
+- Warnings for Death Mark.    
+- An Alert to move out of Death Mark's radius.    
+- Warnings for Greater Death Mark and it's duration.    
+- An Alert before Greater Death Mark to Look at Dhuum.    
+- An Alert when newly afflicted players can stay on group.
 
-<!-- ========== Cairn ========== -->
-<h3>Cairn</h3>
+<h3>Golem Spawns</h3>
 
-<h4>All Agonies</h4>
+- Warnings for the Golem Spawns after the first 2m 30s of the fight.    
+- An Alert when the Golem has spawned.
 
-- Displays when the next Agony is applied, and to yell at them to get off group.
+<h3>All Greens</h3>
 
-<h4>Specific Agonies</h4>
+- Warnings for each Green spawn and which player it's for.    
+- Warnings for the next green location.
 
-- If you're baiting an agony, displays when the agony you're baiting will happen, a marker for where to stand, and when it ends. If you get ported, the marker will stay so you can find your way back. When you're on top of the marker, it will dissapear.
+<h3>Specific Greens</h3>
 
-  - These agonies come in Kiting and No-Kiting strategies, with a specific agony for each. The exact positions I use for the markers can be found in my [Marker Pack](https://github.com/QuitarHero/Heros-Marker-Pack). Agony #1 for Kite strategy has no marker as where they go and how they kite can vary, and they have a large area to kite in.
+- Warnings for each relevant Green spawn and where to go.    
+- A Trail, leading to the next green when it's almost time to go.
+- Markers where the next green location is.    
+- A Warning for the time remaining to collect your orbs.
 
-<!-- ========== Mursaat Overseer ========== -->
-<h3>Mursaat Overseer</h3>
+<!-- ==================== TWIN LARGOS ============================================================ -->
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Twin Largos</h2>
 
-<h4>Dispel</h4>
+These are <b>Automatic</b> timers, beginning when you enter combat.
 
-- Displays a countdown until the next Shield spawns (if there's an available scout) and when to Dispel.
+- A Warning for the next breakbar.    
+- An Alert to break the bar.
 
-<h4>Challenge Mode</h4>
+<!-- ==================== QADIM ============================================================ -->
+<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Qadim</h2>
 
-- Displays a countdown until the next Blue Square spawn, and how much time you have to get into one.
+These are <b>Automatic</b> timers, beginning when you enter combat.
 
-<!-- ========== Samarog ========== -->
-<h3>Samarog</h3>
-
-<h4>Spear Spawns</h4>
-
-- Displays a countdown until the next set of Spear Spawns in regular Samarog.
-
-<h4>Challenge Mode</h4>
-
-- Displays Spear Spawns as such: two markers will be placed; one where the spear is currently spawning, and another where the next one will spawn at. This will continue indefinitely in a sort of domino-effect throughout the fight. In addition, it will note which spawn out of twelve it is.
-
-- Displays when Spear Return happens and which Spear Return it is out of ten (pre-enrage).
-
-- Displays a countdown for the next Inevitable Betrayal.
-
-
-
-<!-- ==================== HALL OF CHAINS =============================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Hall of Chains</h2>
-
-<!-- ========== Dhuum ========== -->
-<h3>Dhuum</h3>
-
-<h4>All Greens</h4>
-
-- Displays a countdown for each green and where to go (via typical marker placements) for each green in advance.
-
-<h4>Specific Greens</h4>
-
-- Displays a countdown until your next green, and where to go in advance (with trail assistance).
-
-- Displays a marker significantly in advance at the next green you need to go to.
-
-- Displays how much time you have remaining to collect 5 orbs.
-
-- For Green 2 (kiter), this simply skips the first Green 2.
-
-<h4>Boss Attacks</h4>
-
-- Displays a countdown for each Dip and when to move.
-
-- Displays a countdown until the next Soul Split, and when to look at the boss.
-
-- Displays an alert when newly afflicted players can stay on the group. The alert will be on screen 9.5s before the Soul Split, meaning if afflicted happens simulotaneously with the alert, it should be safe to stay.
-
-<h4>Golem Spawns</h4>
-
-- Displays approximately when golems should spawn after the main fight begins.
-
-
-
-<!-- ==================== MYTHWRIGHT GAMBIT ============================================================ -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Mythwright Gambit</h2>
-
-<!-- ========== Twin Largos ========== -->
-<h3>Twin Largos</h3>
-
-- Displays when the next breakbar will happen for the boss you're fighting.
-
-<!-- ========== Qadim ========== -->
-<h3>Qadim</h3>
-
-<h4>Lamp</h4>
-
-- Displays where to go each time you go down in the lamp.
-
-- Displays how much time you have until the second Hydra CC, and the second Destroyer CC.
-
-- For Lamp #3 only, it will only display markers relating to Lamp #3.
+- Warnings for the time until the next breakbar.    
+- Markers for the best path through the Lamp maze for each phase.
