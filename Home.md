@@ -30,10 +30,12 @@ Timers are a combination of alerts, warnings, markers, and/or trails that show u
 
 <h2>Installation</h2>
 
-1. Download the latest [release](https://github.com/QuitarHero/Hero-Timers/releases).    
-2. Place the `.zip` in `Documents/Guild Wars 2/addons/blishhud/timers`.    
+1. Download the latest Timer Module from Blish HUD's Module Repo in-game.    
+2. Download the latest [release](https://github.com/QuitarHero/Hero-Timers/releases).    
+3. Place the `.zip` in `Documents/Guild Wars 2/addons/blishhud/timers`. If the `/timers` directory does not exist, create one.    
 By default, there is no need to extract the file; it works as intended in its `.zip` format. If you'd like to change or edit any timer, you can extract the `.zip` in the `/timers` directory.    
-3. Reload the Timer Module.
+4. Reload the Timer Module.
+5. Go to the newly created Timer Tab at the left-hand section of Blish HUD and enable/disable any timer you'd like. Done!
 
 <h2>Developer Notes</h2>
 
