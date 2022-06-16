@@ -30,7 +30,7 @@
 
 <h2>Description</h2>
 
-Timers are a combination of alerts, warnings, markers, and/or trails that show up at varying timestamps throughout a combat encounter. They are used by  [Blish HUD](https://github.com/blish-hud)'s Timer Module. 
+Timers are a combination of alerts, warnings, markers, and/or trails that show up at varying timestamps throughout a combat encounter. They are used by  [Blish HUD](https://github.com/blish-hud)'s Timer Module. If for any reason a timer doesn't properly reset (such as being resurrected by your group after a wipe), you can toggle the timer in the timer tab to manually reset it.
 
 <h3>Types of Timers</h3>
 
