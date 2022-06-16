@@ -10,7 +10,7 @@
 > 2.3. [Others](https://github.com/QuitarHero/Hero-Timers/wiki#others)    
 > 3. [Strikes](https://github.com/QuitarHero/Hero-Timers/wiki#strikes)    
 > 4.1. [KO: Normal Mode](https://github.com/QuitarHero/Hero-Timers/wiki#-kaineng-overlook-normal-mode)    
-> 4.2. [KO: Challenge Mode](https://github.com/QuitarHero/Hero-Timers/wiki#kaineng-overlook-challenge-mode)    
+> 4.2. [KO: Challenge Mode](https://github.com/QuitarHero/Hero-Timers/wiki#-kaineng-overlook-challenge-mode)    
 > 4. [Raids](https://github.com/QuitarHero/Hero-Timers/wiki#raids)    
 > 4.1. [Sabetha the Saboteur](https://github.com/QuitarHero/Hero-Timers/wiki#-sabetha-the-saboteur)    
 > 4.2. [Slothasor](https://github.com/QuitarHero/Hero-Timers/wiki#-slothasor)    
@@ -25,7 +25,7 @@
 > 4.11. [Dhuum](https://github.com/QuitarHero/Hero-Timers/wiki#-dhuum)    
 > 4.12. [Twin Largos](https://github.com/QuitarHero/Hero-Timers/wiki#-twin-largos)    
 > 4.13. [Qadim](https://github.com/QuitarHero/Hero-Timers/wiki#-qadim)     
-> 5. [Dungeons](https://github.com/QuitarHero/Hero-Timers/wiki#-dungeons)    
+> 5. [Dungeons](https://github.com/QuitarHero/Hero-Timers/wiki#dungeons)    
 > 5.1. [AC: P3 Gravelings](https://github.com/QuitarHero/Hero-Timers/wiki#-ascalonian-catacombs-p3-gravelings)
 
 <h2>Description</h2>
