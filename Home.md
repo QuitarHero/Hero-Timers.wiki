@@ -195,7 +195,7 @@ This is a <b>Multi-Phase timer</b>, activating when combat begins and entering X
 <!-- ==================== CAIRN THE INDOMITABLE ====================================================== -->
 <h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Cairn the Indomitable</h2>
 
-These are <b>Single-Phase timers</b>, activating when combat begins, end ending on instance leave, a wipe, or leaving the arena. There are two specific agony strategies supported; both can be found in my [Marker Pack](https://github.com/QuitarHero/Heros-Marker-Pack).
+These are <b>Single-Phase timers</b>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena. There are two specific agony strategies supported; both can be found in my [Marker Pack](https://github.com/QuitarHero/Heros-Marker-Pack).
 
 <h3>All Agony</h3>
 
