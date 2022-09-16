@@ -47,15 +47,35 @@ Talk about purification 1 stuff
 
 <h2>Jormag</h2>
 
-Talk about jormag stuff
+- When Jormag Spawns.    
+- When the 'Share the Void' mechanic happens and how long it lasts.    
+- When the 'Spread' mechanic happens and how long it lasts.    
+- When 'Void Pools' are applied and how long until they drop.    
+- When the 'Breath of Jormag' attack happens and how long it lasts.    
+- When the 'Lightning of Jormag' attack happens and how long it lasts.    
+- When the 'Icy Spikes' attack happens and how long it lasts.    
+- Markers for Share the Void green circles before they spawn, and where the second green set is when the first is active.    
+- Markers for how close you can get to the center orb for Void Pools, Spread, and Share the Void before being overtaken.
 
 <h2>Primordus</h2>
 
-Talk about primordus stuff
+- When Primordus Spawns.    
+- When the 'Share the Void' mechanic happens and how long it lasts.    
+- When the 'Spread' mechanic happens and how long it lasts.    
+- When 'Void Pools' are applied and how long until they drop.    
+- When the 'Jaws of Destruction' attack happens, time to move away, and how long it lasts.    
+- When the 'Lava Slam' attack happens, and when it makes impact.    
+- Markers for Share the Void green circles before they spawn, and where the second green set is when the first is active.    
+- Markers for how close you can get to the center orb for Void Pools, Spread, and Share the Void before being overtaken.    
+- A Lava Slam animation that slowly becomes more opaque as the attack nears, disappearing when the attack actually happens.
 
 <h2>Kralkatorrik</h2>
 
-Talk about kralkatorrik stuff
+- When Kralkatorrik Spawns.    
+- When 'Void Pools' are applied and how long until they drop.    
+- When 'Branding Beams' happen and how long they last.    
+- When 'Crystal Barrages' happen and how long they last.    
+- Markers for how close you can get to the center orb for Void Pools before being overtaken.
 
 <h2>Purification 2</h2>
 
@@ -63,11 +83,27 @@ Talk about purification 2 stuff
 
 <h2>Mordremoth</h2>
 
-Talk about mordremoth stuff
+- When Mordremoth Spawns.    
+- When the 'Spread' mechanic happens and how long it lasts.    
+- When 'Void Pools' are applied and how long until they drop.    
+- When 'Poison Roar' happens and how long until impact.    
+- When 'Shock Waves' happen and how long until each wave makes impact.    
+- Markers for how close you can get to the center orb for Void Pools and Spread before being overtaken.    
+- Markers for each Poison Roar impact location in further advance than what the game provides, disappearing when the in-game circles appear.
 
 <h2>Zhaitan</h2>
 
-Talk about zhaitan stuff
+- When Zhaitan Spawns.    
+- When the 'Share the Void' mechanic happens and how long it lasts.    
+- When the 'Spread' mechanic happens and how long it lasts.    
+- When 'Void Pools' are applied and how long until they drop.    
+- When the 'Zhaitan's Reach' enemies spawn.    
+- When the 'Putrid Deluge' attack happens, how long to move out of the attack indicators, and how long the attack lasts.    
+- When the 'Claw Slam' attack happens and how long until impact.    
+- When the 'Scream of Zhaitan' attack happens and how long until impact.    
+- Markers for Share the Void green circles before they spawn, and where the second/third green sets are when the previous is active.    
+- Markers for how close you can get to the center orb for Void Pools, Spread, and Share the Void before being overtaken.    
+- Markers for each Putrid Deluge impact location in further advance than what the game provides, disappearing when the in-game circles appear.
 
 <h2>Purification 3</h3>
 
@@ -75,7 +111,21 @@ Talk about purification 3 stuff
 
 <h2>Soo-Won P1</h2>
 
-Talk about soo-won p1 stuff
+- When Soo-Won Spawns.    
+- When the 'Share the Void' mechanic happens and how long it lasts.    
+- When the 'Spread' mechanic happens and how long it lasts.    
+- When 'Void Pools' are applied and how long until they drop.    
+- When 'Magic Hail' impacts happen after notable attacks.    
+- When the 'Tsunami Wave' attack happens and how long until the wave disappears.    
+- When the 'Claw Slap' attack happens and how long until impact.    
+- When the 'Tail Slam' attack happens and how long until the wave disappears.    
+- When the 'Void Beam' attack happens and how long it lasts.    
+- Markers for Share the Void green circles before they spawn, and where the second/third green sets are when the previous is active.    
+- Markers for how close you can get to the center orb for Void Pools, Spread, and Share the Void before being overtaken.    
+- Markers for the Tsunami Wave and it's Magic Hail impact locations in further advance, disappearing when the in-game indicators appear.    
+- Markers for the shown in-game Claw Slap indicator, the actual Claw Slap danger zone, and it's Magic Hail impact locations in further advance, disappearing when the in-game indicators appear. The actual Claw Slap danger zone persists until the Claw Slap attack completes.    
+- Markers for the Tail Slam and it's Magic Hail impact locations in further advance, disappearing when the in-game indicators appear.    
+- Markers for the Void Beam impact locations in further advance. The orange "fill" of the attack indicators disappear when the in-game indicators appear, and the borders disappear when the in-game attack completes.
 
 <h2>Void Amalgamate</h2>
 
