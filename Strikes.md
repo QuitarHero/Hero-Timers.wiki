@@ -27,9 +27,17 @@ hello this is a wip please ignore for now thank you
 
 <h2>About</h2>
 
-introduce the timer because it is quite involved
+- The Harvest Temple Challenge Mode Combat Timer is a comprehensive hotkey timer, providing notifications on boss attacks, boon and void pool applications,  markers for attack indication, and much more. It's designed to provide non-group specific information so it can be run alongside any additional user-created timer packs for void pool drop locations, spread locations, portal locations, etc.    
+- The timer properly transitions through phases when you use the hotkey when a Heart has been purified, and when a Dragon dies (in other words, when a phase finishes).
 
-<h2>General<h2>
+<h3>Known Issues</h3>
+
+- It is possible (but unlikely) to run into the reset trigger area on accident during the second Primordus spread and Soo-Won void pool drops. The reset trigger is a small radius circle around the area you respawn after a wipe. If you continually run into it, you can do the following:
+    - Extract the timer and delete the `.zip`. Go into the timer's `.bhtimer` file, and make the first position number in the reset have a very large number. Save, and restart Blish HUD. What this will do is 'remove' the reset condition, making it so the only two ways to reset the timer are to press the hotkey while out-of-combat until no more notifications show up (putting it back at the beginning), or by pressing the 'reset timer' button the module provides.    
+
+  There are more ways of solving the issue, but the following two above solutions allow notifications and markers to persist after you die, and allow you to continually cycle through the timer's phases even when dead.
+
+<h2>General</h2>
 
 Talk about features that are present on most/all phases
 
