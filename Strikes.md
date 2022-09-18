@@ -8,7 +8,7 @@
 > 2.2. [Trio Phase](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#trio-phase)    
 > 2.3. [Duo Phase](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#duo-phase)    
 > 2.4. [Challenge Mode](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-kaineng-overlook-challenge-mode)    
-> 3. <b>[Harvest Temple (CM)](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#harvest-temple)</b>    
+> 3. <b>[Harvest Temple (CM)](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-harvest-temple)</b>    
 > 3.1. [About](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#about)    
 > 3.2. [Purifications](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-purifications)    
 > 3.3. [Jormag](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-jormag)    
