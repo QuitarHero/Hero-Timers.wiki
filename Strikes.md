@@ -10,16 +10,18 @@ hello this is a wip please ignore for now thank you
 > 1.3. [Minister Li P2]()    
 > 1.4. [Duo Phase]()    
 > 1.5. [Minister Li P3]()    
-> 2. <b>[Harvest Temple]()</b>    
-> 2.1. [About]()    
-> 2.2. [Purifications]()    
-> 2.3. [Jormag]()    
-> 2.4. [Primordus]()    
-> 2.5. [Kralkatorrik]()    
-> 2.6. [Mordremoth]()    
-> 2.7. [Zhaitan]()    
-> 2.8. [Soo-Won]()    
-> 2.9. [F.A.Q.]()
+> 2. <b>[Harvest Temple](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#harvest-temple)</b>    
+> 2.1. [About](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#about)    
+> 2.2. [Purifications](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-purifications)    
+> 2.3. [Jormag](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-jormag)    
+> 2.4. [Primordus](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-primordus)    
+> 2.5. [Kralkatorrik](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-kralkatorrik)    
+> 2.6. [Mordremoth](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-mordremoth)    
+> 2.7. [Zhaitan](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-zhaitan)    
+> 2.8. [Soo-Won](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-soo-won)    
+> 2.9. [F.A.Q.](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#frequently-asked-questions)
+
+<h1>Harvest Temple</h1>
 
 <h2>About</h2>
 
