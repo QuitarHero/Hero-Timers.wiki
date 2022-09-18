@@ -2,14 +2,12 @@
 
 > <h3><b>Contents</b></h3>
 >  
-> 1. <b>[Aetherblade Hideout]()</b>
-> 2. <b>[Kaineng Overlook]()</b>    
-> 2.1. [Minister Li P1]()    
-> 2.2. [Trio Phase]()    
-> 2.3. [Minister Li P2]()    
-> 2.4. [Duo Phase]()    
-> 2.5. [Minister Li P3]()    
-> 2.6. [Challenge Mode]()    
+> 1. <b>[Aetherblade Hideout](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-aetherblade-hideout)</b>
+> 2. <b>[Kaineng Overlook](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-kaineng-overlook-normal-mode)</b>    
+> 2.1. [Minister Li](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#minister-li)    
+> 2.2. [Trio Phase](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#trio-phase)    
+> 2.3. [Duo Phase](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#duo-phase)    
+> 2.4. [Challenge Mode](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-kaineng-overlook-challenge-mode)    
 > 3. <b>[Harvest Temple (CM)](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#harvest-temple)</b>    
 > 3.1. [About](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#about)    
 > 3.2. [Purifications](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-purifications)    
