@@ -2,30 +2,91 @@
 
 > <h3><b>Contents</b></h3>
 >  
-> 1. <b>[Kaineng Overlook]()</b>    
-> 1.1. [Minister Li P1]()    
-> 1.2. [Trio Phase]()    
-> 1.3. [Minister Li P2]()    
-> 1.4. [Duo Phase]()    
-> 1.5. [Minister Li P3]()    
-> 2. <b>[Harvest Temple](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#harvest-temple)</b>    
-> 2.1. [About](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#about)    
-> 2.2. [Purifications](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-purifications)    
-> 2.3. [Jormag](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-jormag)    
-> 2.4. [Primordus](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-primordus)    
-> 2.5. [Kralkatorrik](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-kralkatorrik)    
-> 2.6. [Mordremoth](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-mordremoth)    
-> 2.7. [Zhaitan](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-zhaitan)    
-> 2.8. [Soo-Won](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-soo-won)    
-> 2.9. [F.A.Q.](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#frequently-asked-questions)
+> 1. <b>[Aetherblade Hideout]()</b>
+> 2. <b>[Kaineng Overlook]()</b>    
+> 2.1. [Minister Li P1]()    
+> 2.2. [Trio Phase]()    
+> 2.3. [Minister Li P2]()    
+> 2.4. [Duo Phase]()    
+> 2.5. [Minister Li P3]()    
+> 2.6. [Challenge Mode]()    
+> 3. <b>[Harvest Temple (CM)](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#harvest-temple)</b>    
+> 3.1. [About](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#about)    
+> 3.2. [Purifications](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-purifications)    
+> 3.3. [Jormag](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-jormag)    
+> 3.4. [Primordus](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-primordus)    
+> 3.5. [Kralkatorrik](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-kralkatorrik)    
+> 3.6. [Mordremoth](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-mordremoth)    
+> 3.7. [Zhaitan](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-zhaitan)    
+> 3.8. [Soo-Won](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-soo-won)    
+> 3.9. [F.A.Q.](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#frequently-asked-questions)
 
-<h1>Harvest Temple</h1>
+<h2><img src="https://assets.gw2dat.com/2700772.png" width="30" height="30"> Aetherblade Hideout</h2>
+
+This is a <b>Single-Phase timer</b>, activating when combat begins, and ending on instance leave or a wipe.
+
+- Warnings for the three types of initial boon rip the encounter can do.
+
+<!-- ==================== KO: NORMAL MODE ================================================================= -->
+<h2><img src="https://assets.gw2dat.com/2700772.png" width="30" height="30"> Kaineng Overlook: Normal Mode</h2>
+
+This is a <b>Multi-Phase timer</b>, activating when you enter Minister Li's platform once combat has begun, and ends on instance leave or a wipe. Trio and Duo Phases are activated when Minister Li throws the group back to the main platform, and Minister Li's timers are activated when re-entering his platform. Due to the fact that the timer relies on <i>your entry</i> into an area, Minister Li's timers may be inaccurate if you are either not the first to arrive, or don't go up with the group. The Trio and Duo Phases are unaffected by this, as everyone enters the main platform at the same time.
+
+<h3>Minister Li</h3>
+
+- A Warning for Dragon Slash: Wave.
+- A Warning for Dragon Slash: Rush.
+- Markers for the next location Minister Li will Rush to in Phases 2 and 3.
+- Warnings for Dragon Slash: Burst.
+- An Alert before the Spread mechanic.
+- A Warning for the Spread mechanic.
+- A Warning for the Shared Destruction mechanic.
+
+<h3>Trio Phase</h3>
+
+- A Warning for the initial boss spawns.
+- A Warning for The Enforcer's Rushing Justice and its duration.
+- A Warning for The Enforcer's Booming Command's duration.
+- Markers for The Enforcer's Rushing Justice. These show up 15 seconds before he arrives, with lines and numbers accordingly.
+- A Warning for The Enforcer's Heaven's Palm and its duration.
+- A Warning for The Mindblade's Storm of Swords and it's charge-up time.
+- A Warning for The Ritualist's Volatile Expulsion and it's duration.
+
+<h3>Duo Phase</h3>
+
+- A Warning for the initial boss spawns.
+- A Warning for The Mech Rider's Pushback + Mines attack and its duration.
+- A Warning for The Mech Rider's Jade Buster Cannon, charge-up time, and it's duration.
+- Warnings for The Mech Rider's Explosive Uppercut.
+- A Warning for The Sniper's teleports, both to and from the arena.
+- A Warning for the Spread mechanic.
+- A Warning for Shared Destruction.
+- A Warning for The Sniper's Jade Ricochet attack.
+- A Warning for The Sniper's Jade Laser Shot attack.
+
+<!-- ==================== KO: CHALLENGE MODE ================================================================= -->
+<h2><img src="https://assets.gw2dat.com/2700772.png" width="30" height="30"> Kaineng Overlook: Challenge Mode</h2>
+
+This is a <b>Multi-Phase timer</b>, activating when entering Minister Li's platform once combat has begun, and ends on instance leave or a wipe. This timer has the same disclaimers that Normal Mode has.
+
+<b><i>In addition to all of Normal Mode's features,</b></i> this timer provides:
+
+- Warnings for Minister Li's Dragon Slash - Wave Twitches in Phase 1.    
+- Increased mechanic count for Dragon Slash - Burst, Jade Ricochet Shot, Explosive Uppercut, Shared Destruction, and Spread.    
+- Warnings for The Ritualist's Lightning Storm.    
+- Warnings for The Mindblade's Rain of Blades.    
+- Additional Warnings, detailing incoming mechanic sets.    
+- Different timings to adapt to Challenge Mode's changes.
+
+<h2><img src="https://assets.gw2dat.com/2700772.png" width="30" height="30"> Harvest Temple</h2>
 
 <h2>About</h2>
 
-- The Harvest Temple Challenge Mode Combat Timer is a comprehensive hotkey timer, providing notifications on boss attacks, boon and void pool applications,  markers for attack indication, and much more. It's designed to provide non-group specific information so it can be run alongside any additional user-created timer packs for void pool drop locations, spread locations, portal locations, etc.    
-- The timer properly transitions through phases when you use the hotkey when a Heart has been purified, and when a Dragon dies (in other words, when a phase finishes).
-- The timer enforces a 0.5s grace period (meaning you have 0.5s to activate the hotkey when a Heart is purified and when a Dragon dies).
+This is a comprehensive **Multi-Phase, Hotkey timer**, activating on combat start, and ending on instance leave or a wipe. It provides notifications on boss attacks, boon and void pool applications, markers for attack indication, and much more. It's designed to provide non-group specific information so it can be run alongside any additional user-created timer packs for void pool drop locations, spread locations, portal locations, etc.    
+
+The timer properly transitions through phases when you use the hotkey when a Heart has been purified, and when a Dragon dies (in other words, when a phase finishes).    
+
+The timer enforces a 0.5s grace period (meaning you have 0.5s to activate the hotkey when a Heart is purified and when a Dragon dies).
 
 ---
 
