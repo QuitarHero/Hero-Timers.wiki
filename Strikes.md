@@ -1,7 +1,5 @@
 # Strike Features
 
-hello this is a wip please ignore for now thank you
-
 > <h3><b>Contents</b></h3>
 >  
 > 1. <b>[Kaineng Overlook]()</b>    
