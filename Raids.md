@@ -2,19 +2,19 @@
 
 > <h3><b>Contents</b></h3>
 >    
-> 1. [Sabetha the Saboteur]()    
-> 2. [Slothasor]()    
-> 3. [Bandit Trio]()    
-> 4. [Matthias]()    
-> 5. [Xera]()    
-> 6. [Cairn the Indomitable]()    
-> 7. [Mursaat Overseer]()    
-> 8. [Samarog]()    
-> 9. [Deimos]()    
-> 10. [Soulless Horror]()    
-> 11. [Dhuum]()    
-> 12. [Twin Largos]()    
-> 13. [Qadim]()    
+> 1. [Sabetha the Saboteur](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-sabetha-the-saboteur)    
+> 2. [Slothasor](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-slothasor)    
+> 3. [Bandit Trio](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-bandit-trio)    
+> 4. [Matthias](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-matthias)    
+> 5. [Xera](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-xera)    
+> 6. [Cairn the Indomitable](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-cairn-the-indomitable)    
+> 7. [Mursaat Overseer](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-mursaat-overseer)    
+> 8. [Samarog](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-samarog)    
+> 9. [Deimos](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-deimos)    
+> 10. [Soulless Horror](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-soulless-horror)    
+> 11. [Dhuum](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-dhuum)    
+> 12. [Twin Largos](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-twin-largos)    
+> 13. [Qadim](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-qadim)    
 
 <!-- ==================== SABETHA THE SABOTEUR ================================================================= -->
 <h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Sabetha the Saboteur</h2>
@@ -35,7 +35,7 @@ These are <b>Single-Phase timers</b>, activating when combat begins, and ending 
 <!-- ==================== SLOTHASOR ============================================================== -->
 <h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Slothasor</h2>
 
-This is a <b>Single-Phase timer</b>, activating when combat begins, and ending on instance leave, a wipe, or when using the jumping mushroom / ley-rifting to Trio's ley-rift.
+This is a <b>Single-Phase timer</b>, activating when combat begins, and ending on instance leave, a wipe, or on player death.
 
 - A Warning for each edible mushroom spawn.    
 - An Alert when an edible mushroom has spawned.    
@@ -46,7 +46,7 @@ This is a <b>Single-Phase timer</b>, activating when combat begins, and ending o
 <!-- ==================== BANDIT TRIO ============================================================== -->
 <h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Bandit Trio</h2>
 
-This is a <b>Single-Phase timer</b>, activating when combat begins, and ending on instance leave, a wipe, or entering the area by Trio's post-fight ley-rift.
+This is a <b>Single-Phase timer</b>, activating when combat begins, and ending on instance leave, a wipe, or player death.
 
 - A Warning for each Boss spawn.    
 - Warnings when Bandit Saboteurs spawn.    
