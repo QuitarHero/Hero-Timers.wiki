@@ -16,7 +16,7 @@ Timers are a combination of alerts, warnings, markers, and/or trails that show u
 
 <h3>Types of Timers</h3>
 
-- <b>Single-Phase Timers</b> are less complex timers that begin upon combat start, and end when you leave the encounter's area of effect. This means that if you were to die mid-fight, the timer would still provide notifications.    
+- <b>Single-Phase Timers</b> are less complex timers that begin upon combat start, and end when you either leave the encounter's area of effect, or get out of combat (which includes dying!).    
 These timers include: Sabetha, Slothasor, Trio, Matthias, Cairn, Mursaat Overseer, Samarog, Dhuum, Aetherblade Hideout.
 
 - <b>Multi-Phase Timers</b> are more complex timers that begin upon combat start, and end when you either leave the encounter's area of effect, or you exit combat (which includes dying!).    
