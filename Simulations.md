@@ -99,24 +99,55 @@ All of the following have the following features in their respective phases, whe
 
 <h3>Does not display</h3>
 
-- Jormag's third 'Share the Void' set.    
+- <u>Jormag's third 'Share the Void' set</u>    
 <i>I just don't have a recent log to inspect to acquire the data, and I haven't had the opportunity to get a group to intentionally make Jormag take longer than it should to get it.</i>
-- Jormag's Icy Spike Attack Boundary.    
+- <u>Jormag's Icy Spike Attack Boundary</u>    
 <i>Jormag has been the most painful Dragonvoid to simulate and I need a break from it. This will require a lot of manual testing and confirmation which will be difficult considering the nature of the attack.</i>
-- All Dragonvoid projectile and beam visuals.    
+- <u>All Dragonvoid projectile and beam visuals</u>    
 <i>This includes stuff like Jormag's "breath" coming from her mouth to their corresponding AoE's, Mordremoth's Poison Roar projectiles that come from him which impact each circle, etc. There is no good data available to even begin extrapolating the information required to simulate projectiles and even if there were, I have no easy, reproduceable method of creating the sheer amount that are required.</i>
-- Heart and Amalgamate movement and attacks.    
+- <u>Heart and Amalgamate movement and attacks</u>    
 <i>All data displayed is hardcoded - and as such is static, so any movement/attack simulation would only be a potential example. With that in mind, it'd be useful to know what a bad, mediocre, good, and/or otherwise unique purification phase can be like, and in addition to the sheer amount of work that'd require, there's currently no good way with the module to facilitate this without inconvenient and intrusive timer spam.</i>
-- Actual Enemy Spawns.    
+- <u>Actual Enemy Spawns</u>    
 <i>Same reason given above.</i>
-- Dragon Orbs.    
+- <u>Dragon Orbs</u>    
 <i>This is currently possible and available, but only as a separate timer found in my [Discord](https://discord.gg/rCEuzGz), found in the [#beta-stuff](https://discord.com/channels/436612816468836352/891884590216658964/1039471513151230023) channel (link to message). The reason it's not in the main pack by default is the significant performance degradation it has on Blish HUD, bringing it's framerate down to roughly 40FPS with both Dragon Orb timers enabled and the Main Simulation enabled. It is a sluggish experience (but still usable) that comes with the unexpected issue that as long as the timers are toggled on, even if they are not actively 'running', they will affect Blish HUD's framerate, which itself can cause many false bug reports. In short, for simplicity and due to performance concerns, until the module is optimized to not take such a performance hit, Dragon Orb timers will only be available in my pack discord.</i>
 
 <h2>Addon Timers</h2>
 
+Addon timers are optional timers that have unique features, either requiring separate timers to function correctly, or are variable and for ease of access have been put into separate timers. They can be run alongside the Main Simulation, functioning the same. Some addon timers require the use of 'Hotkey 1'; it's purpose being that some mechanics, such as Skullpiercer spawns and Dragon Orbs, persist over multiple phases, but then are irrelevant afterwards; pressing 'Hotkey 1' will toggle off the feature and the timer will remain "inactive" until reset.
+
+<h3>Enemy Spawns 1</h3>
+
+- Warnings for Void Stormseers spawns during Jormag.    
+- Warnings for Void Enemy spawns starting from the beginning of Soo-Won.    
+<i>Soo-Won enemy spawns supports a total of 10 minutes of spawns.</i>
+
+<h3>Enemy Spawns 2</h3>
+
+- Warnings for Void Skullpiercer spawns, starting from Purification 2.
+
+<h3>Void Pools</h3>
+
+All Void Pool locations provided are based on what my group performed when we got our kill. If you would like to change any location, here's how you can go about it:
+
+1.) Extract `Hero.Timer.Pack.zip` into the `/timers` directory, so all the `.bhtimer` files are visible. It should look like: `/timers/StrB10 - Simulation - Void Pools 1.bhtimer`. Open the first or second timer up in a text/code editor.    
+2.) In the `"phases"` section, you will see several phases for Purifications and Dragonvoids; find the dragon(s) you would like to edit. Here's an example of what you're looking for: Soo-Won P1's [Markers](https://github.com/QuitarHero/Hero-Timers/blob/577bbe7346bf74d26d79ea0c0ec166446a4fb534/timers/StrB10%20-%20Simulation%20-%20Void%20Pools%201.bhtimer#L353-L362) and [Direction](https://github.com/QuitarHero/Hero-Timers/blob/577bbe7346bf74d26d79ea0c0ec166446a4fb534/timers/StrB10%20-%20Simulation%20-%20Void%20Pools%201.bhtimer#L396-L399).    
+3.) For Markers, they each have a `"position": [x, z, y],`. All that matters is the `X` and `Z` coordinates, as the `Y` is the vertical coordinate that places markers right above the spot, and the circles on the ground.    
+3.1.) In-game, download the Mumble-Link module and enable it.    
+3.2.) Enter a Harvest Temple instance, and walk to the spot on the arena you want the center of the Void Pool to be.    
+3.3.) Toggle on the Mumble-Link UI, and where it shows `XYZ`, click the coordinates provided, and they will be copied to your clipboard. Since we only care about `X` and `Z` (or first and third numbers), you can ignore the number that roughly corresponds to `391.7##`.    
+3.4.) Replace the first two numbers in each `position` with the first and third numbers you got from the Mumble-Link module.    
+    Example: The current position is: `"position": [6.66952, -483.507, 392.7156],`, and the coordinates I just got are: `-1.234321234, 391.7167, -523.9878987`. The new position would now be: `"position": [-1.234321234, -523.9878987, 392.7156],`.
 
 
 
+
+
+<h4>Void Pools 1</h4>
+
+
+
+<h4>Void Pools 2</h4>
 
 
 
