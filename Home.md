@@ -62,4 +62,4 @@ You can enable/disable any timer like you would add an achievement to your watch
 - [Raid Timers](https://github.com/QuitarHero/Hero-Timers/wiki/Raids)    
 - [Strike Timers](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes)    
 - [Dungeon Timers](https://github.com/QuitarHero/Hero-Timers/wiki/Dungeons)
-
+- [Simulation Timers](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations)
