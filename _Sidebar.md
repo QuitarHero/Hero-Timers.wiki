@@ -1,4 +1,5 @@
 - [**Home**](https://github.com/QuitarHero/Hero-Timers/wiki)<br>
 - [**Raids**](https://github.com/QuitarHero/Hero-Timers/wiki/Raids)<br>
 - [**Strikes**](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes)<br>
-- [**Dungeons**](https://github.com/QuitarHero/Hero-Timers/wiki/Dungeons)
+- [**Dungeons**](https://github.com/QuitarHero/Hero-Timers/wiki/Dungeons)<br>
+- [**Simulations**](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations)
