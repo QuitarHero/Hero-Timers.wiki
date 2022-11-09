@@ -4,24 +4,24 @@ this is not done pls ignore ty :)
 
 > <h3><b>Contents</b></h3>
 > 
-> 1. <b>[About]()</b>    
-> 2. <b>[Harvest Temple Challenge Mode]()</b>    
-> 2.1. [Summary]()    
-> 2.2. [Features]()    
-> &nbsp;&nbsp;&nbsp;&nbsp;a. [General]()    
-> &nbsp;&nbsp;&nbsp;&nbsp;b. [Jormag]()    
-> &nbsp;&nbsp;&nbsp;&nbsp;c. [Primordus]()    
-> &nbsp;&nbsp;&nbsp;&nbsp;d. [Kralkatorrik]()    
-> &nbsp;&nbsp;&nbsp;&nbsp;e. [Mordremoth]()    
-> &nbsp;&nbsp;&nbsp;&nbsp;f. [Zhaitan]()    
-> &nbsp;&nbsp;&nbsp;&nbsp;g. [Soo-Won]()    
-> &nbsp;&nbsp;&nbsp;&nbsp;h. [Does not display]()    
-> 2.3. [Addon Timers]()    
-> &nbsp;&nbsp;&nbsp;&nbsp;a. [Enemy Spawns 1]()    
-> &nbsp;&nbsp;&nbsp;&nbsp;b. [Enemy Spawns 2]()    
-> &nbsp;&nbsp;&nbsp;&nbsp;c. [Void Pools 1]()    
-> &nbsp;&nbsp;&nbsp;&nbsp;d. [Void Pools 2]()    
-> &nbsp;&nbsp;&nbsp;&nbsp;e. [How to change VP locations]()
+> 1. <b>[About](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#about)</b>    
+> 2. <b>[Harvest Temple Challenge Mode](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#harvest-temple-challenge-mode)</b>    
+> 2.1. [Summary](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#summary)    
+> 2.2. [Features](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#features)    
+> &nbsp;&nbsp;&nbsp;&nbsp;a. [General](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#general)    
+> &nbsp;&nbsp;&nbsp;&nbsp;b. [Jormag](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#jormag)    
+> &nbsp;&nbsp;&nbsp;&nbsp;c. [Primordus](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#primordus)    
+> &nbsp;&nbsp;&nbsp;&nbsp;d. [Kralkatorrik](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#kralkatorrik)    
+> &nbsp;&nbsp;&nbsp;&nbsp;e. [Mordremoth](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#mordremoth)    
+> &nbsp;&nbsp;&nbsp;&nbsp;f. [Zhaitan](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#zhaitan)    
+> &nbsp;&nbsp;&nbsp;&nbsp;g. [Soo-Won](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#soo-won-p1--p2)    
+> &nbsp;&nbsp;&nbsp;&nbsp;h. [Does not display](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#does-not-display)    
+> 2.3. [Addon Timers](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#addon-timers)    
+> &nbsp;&nbsp;&nbsp;&nbsp;a. [Enemy Spawns 1](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#enemy-spawns-1)    
+> &nbsp;&nbsp;&nbsp;&nbsp;b. [Enemy Spawns 2](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#enemy-spawns-2)    
+> &nbsp;&nbsp;&nbsp;&nbsp;c. [Void Pools 1](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#void-pools-1)    
+> &nbsp;&nbsp;&nbsp;&nbsp;d. [Void Pools 2](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#void-pools-2)    
+> &nbsp;&nbsp;&nbsp;&nbsp;e. [How to change VP locations](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#how-to-change-locations)
 
 <h2>About</h2>
 
