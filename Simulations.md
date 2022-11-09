@@ -1,7 +1,5 @@
 # Simulation Features
 
-this is not done pls ignore ty :)
-
 > <h3><b>Contents</b></h3>
 > 
 > 1. <b>[About](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations#about)</b>    
