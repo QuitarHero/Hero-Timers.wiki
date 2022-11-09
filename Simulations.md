@@ -4,7 +4,24 @@ this is not done pls ignore ty :)
 
 > <h3><b>Contents</b></h3>
 > 
-> 1. <b>[Harvest Temple (CM)]()</b>
+> 1. <b>[About]()</b>    
+> 2. <b>[Harvest Temple Challenge Mode]()</b>    
+> 2.1. [Summary]()    
+> 2.2. [Features]()    
+> &nbsp;&nbsp;&nbsp;&nbsp;a. [General]()    
+> &nbsp;&nbsp;&nbsp;&nbsp;b. [Jormag]()    
+> &nbsp;&nbsp;&nbsp;&nbsp;c. [Primordus]()    
+> &nbsp;&nbsp;&nbsp;&nbsp;d. [Kralkatorrik]()    
+> &nbsp;&nbsp;&nbsp;&nbsp;e. [Mordremoth]()    
+> &nbsp;&nbsp;&nbsp;&nbsp;f. [Zhaitan]()    
+> &nbsp;&nbsp;&nbsp;&nbsp;g. [Soo-Won]()    
+> &nbsp;&nbsp;&nbsp;&nbsp;h. [Does not display]()    
+> 2.3. [Addon Timers]()    
+> &nbsp;&nbsp;&nbsp;&nbsp;a. [Enemy Spawns 1]()    
+> &nbsp;&nbsp;&nbsp;&nbsp;b. [Enemy Spawns 2]()    
+> &nbsp;&nbsp;&nbsp;&nbsp;c. [Void Pools 1]()    
+> &nbsp;&nbsp;&nbsp;&nbsp;d. [Void Pools 2]()    
+> &nbsp;&nbsp;&nbsp;&nbsp;e. [How to change VP locations]()
 
 <h2>About</h2>
 
@@ -128,36 +145,49 @@ Addon timers are optional timers that have unique features, either requiring sep
 
 <h3>Void Pools</h3>
 
-All Void Pool locations provided are based on what my group performed when we got our kill. If you would like to change any location, here's how you can go about it:
-
-1.) Extract `Hero.Timer.Pack.zip` into the `/timers` directory, so all the `.bhtimer` files are visible. It should look like: `/timers/StrB10 - Simulation - Void Pools 1.bhtimer`. Open the first or second timer up in a text/code editor.    
-2.) In the `"phases"` section, you will see several phases for Purifications and Dragonvoids; find the dragon(s) you would like to edit. Here's an example of what you're looking for: Soo-Won P1's [Markers](https://github.com/QuitarHero/Hero-Timers/blob/577bbe7346bf74d26d79ea0c0ec166446a4fb534/timers/StrB10%20-%20Simulation%20-%20Void%20Pools%201.bhtimer#L353-L362) and [Direction](https://github.com/QuitarHero/Hero-Timers/blob/577bbe7346bf74d26d79ea0c0ec166446a4fb534/timers/StrB10%20-%20Simulation%20-%20Void%20Pools%201.bhtimer#L396-L399).    
-3.) For Markers, they each have a `"position": [x, z, y],`. All that matters is the `X` and `Z` coordinates, as the `Y` is the vertical coordinate that places markers right above the spot, and the circles on the ground.    
-3.1.) In-game, download the Mumble-Link module and enable it.    
-3.2.) Enter a Harvest Temple instance, and walk to the spot on the arena you want the center of the Void Pool to be.    
-3.3.) Toggle on the Mumble-Link UI, and where it shows `XYZ`, click the coordinates provided, and they will be copied to your clipboard. Since we only care about `X` and `Z` (or first and third numbers), you can ignore the number that roughly corresponds to `391.7##`.    
-3.4.) Replace the first two numbers in each `position` with the first and third numbers you got from the Mumble-Link module.    
-    Example: The current position is: `"position": [6.66952, -483.507, 392.7156],`, and the coordinates I just got are: `-1.234321234, 391.7167, -523.9878987`. The new position would now be: `"position": [-1.234321234, -523.9878987, 392.7156],`.
-
-
-
-
+All Void Pool locations provided are based on what my group performed when we got our kill, and all last four minutes.    
 
 <h4>Void Pools 1</h4>
 
-
+- Jormag's first 2 Void Pools.    
+- Primordus's first 2 Void Pools.    
+- Kralkatorrik's first 4 Void Pools.    
+- Mordremoth's first 4 Void Pools.    
+- Zhaitan's first 3 Void Pools.    
+- Soo-Won P1's first 4 Void Pools.
 
 <h4>Void Pools 2</h4>
 
+- Soo-Won P2's first 5 Void Pools.
 
+<h4>How to change locations</h4>
 
+If you would like to change any location, here's how you can go about it:
 
+<b>1.)</b> Extract `Hero.Timer.Pack.zip` into the `/timers` directory, so all the `.bhtimer` files are visible.    
+It should look like: `/timers/StrB10 - Simulation - Void Pools 1.bhtimer`.    
+Then, open the first or second timer up in a text/code editor.    
+<b>2.)</b> In the `"phases"` section, you will see several phases for Purifications and Dragonvoids; find the dragon(s) you would like to edit.    
+An example: Soo-Won P1 VP1's [Markers](https://github.com/QuitarHero/Hero-Timers/blob/577bbe7346bf74d26d79ea0c0ec166446a4fb534/timers/StrB10%20-%20Simulation%20-%20Void%20Pools%201.bhtimer#L353-L362) and [Direction](https://github.com/QuitarHero/Hero-Timers/blob/577bbe7346bf74d26d79ea0c0ec166446a4fb534/timers/StrB10%20-%20Simulation%20-%20Void%20Pools%201.bhtimer#L396-L399).    
 
+<b>3.) Markers</b> (Arrow and area circles)    
+<b>3.1.)</b> Download the Mumble-link module within Blish HUD.    
+<b>3.2.)</b> Enter a Harvest Temple instance, and walk to the spot on the arena you want the center of the Void Pool to be.    
+<b>3.3.)</b> Toggle the Mumble-Link module's UI on, and click on the numbers to the right of: `XYZ:`. You will get a "Copied!" notification on screen, meaning the numbers have been copied to your clipboard.    
+<b>3.4.)</b> In the `.bhtimer` file, find each marker's `"position": [X, Z, Y],` ([Example](https://github.com/QuitarHero/Hero-Timers/blob/main/timers/StrB10%20-%20Simulation%20-%20Void%20Pools%201.bhtimer#L353-L362:~:text=%22position%22%3A%20%5B6.66952%2C%20%2D483.507%2C%20392.7156%5D%2C)).    
+<i>`X` and `Z` changes it's location on the ground, while `Y` changes the verticality.</i>    
+<b>3.5.)</b> Overwrite each marker's `X` and `Z` values with the coordinates copied from the Mumble-Link module.    
+Example:    
+Current position: `"position": [-1.234321234, -517.898789, 392.7687],`    
+Mumble-Link coordinates: `xpos="12.9878987" ypos="391.7687" zpos="-520.1234321"`    
+New position: `"position": [12.9878987, -520.1234321, 392.7687],`    
+<b>3.6.)</b> Save, and either click on the "reload" icon on the timer, disable and re-enable the module, or restart Blish HUD.    
 
-
-
-
-
-
-
-
+<b>4.) Directions</b> (The leading arrow from your position to where the VP is when it's time to drop it)    
+<b>4.1.)</b> Continuing from the above directions, in the `.bhtimer` file, find the `"destination": [X, Z, Y],` in the `"directions"` section ([Example](https://github.com/QuitarHero/Hero-Timers/blob/main/timers/StrB10%20-%20Simulation%20-%20Void%20Pools%201.bhtimer#L353-L362:~:text=%22destination%22%3A%20%5B6.66952%2C%20%2D483.507%2C%20391.7156%5D%2C)).    
+<b>4.2.)</b> Overwrite the destination's `X` and `Z` values with the coordinates copied from the Mumble-Link module.    
+Example:    
+Current direction: `"destination": [-1.234321234, -517.898789, 392.7687],`    
+Mumble-Link coordinates: `xpos="12.9878987" ypos="391.7687" zpos="-520.1234321"`    
+New direction: `"destination": [12.9878987, -520.1234321, 392.7687],`    
+<b>4.3.)</b> Save, and either click on the "reload" icon on the timer, disable and re-enable the module, or restart Blish HUD.    
