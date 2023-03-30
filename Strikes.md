@@ -18,17 +18,18 @@
 > 3.7. [Zhaitan](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-zhaitan)    
 > 3.8. [Soo-Won](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-soo-won)    
 > 3.9. [F.A.Q.](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#frequently-asked-questions)
+> 4. <b>[Old Lion's Court (CM)](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-old-lions-court-challenge-mode)</b>
 
-<h2><img src="https://assets.gw2dat.com/2700772.png" width="30" height="30"> Aetherblade Hideout</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B7/B7-Default.png" width="30" height="30"> Aetherblade Hideout</h2>
 
-This is a <b>Single-Phase timer</b>, activating when combat begins, and ending on instance leave or a wipe.
+This is a <u>Single-Phase timer</u>, activating when combat begins, and ending on instance leave or a wipe.
 
 - Warnings for the three types of initial boon rip the encounter can do.
 
 <!-- ==================== KO: NORMAL MODE ================================================================= -->
-<h2><img src="https://assets.gw2dat.com/2700772.png" width="30" height="30"> Kaineng Overlook: Normal Mode</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B9/B9-Default.png" width="30" height="30"> Kaineng Overlook: Normal Mode</h2>
 
-This is a <b>Multi-Phase timer</b>, activating when you enter Minister Li's platform once combat has begun, and ends on instance leave or a wipe. Trio and Duo Phases are activated when Minister Li throws the group back to the main platform, and Minister Li's timers are activated when re-entering his platform. Due to the fact that the timer relies on <i>your entry</i> into an area, Minister Li's timers may be inaccurate if you are either not the first to arrive, or don't go up with the group. The Trio and Duo Phases are unaffected by this, as everyone enters the main platform at the same time.
+This is a <u>Multi-Phase timer</u>, activating when you enter Minister Li's platform once combat has begun, and ends on instance leave or a wipe. Trio and Duo Phases are activated when Minister Li throws the group back to the main platform, and Minister Li's timers are activated when re-entering his platform. Due to the fact that the timer relies on <i>your entry</i> into an area, Minister Li's timers may be inaccurate if you are either not the first to arrive, or don't go up with the group. The Trio and Duo Phases are unaffected by this, as everyone enters the main platform at the same time.
 
 <h3>Minister Li</h3>
 
@@ -63,9 +64,9 @@ This is a <b>Multi-Phase timer</b>, activating when you enter Minister Li's plat
 - A Warning for The Sniper's Jade Laser Shot attack.
 
 <!-- ==================== KO: CHALLENGE MODE ================================================================= -->
-<h2><img src="https://assets.gw2dat.com/2700772.png" width="30" height="30"> Kaineng Overlook: Challenge Mode</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B9/B9-Default.png" width="30" height="30"> Kaineng Overlook: Challenge Mode</h2>
 
-This is a <b>Multi-Phase timer</b>, activating when entering Minister Li's platform once combat has begun, and ends on instance leave or a wipe. This timer has the same disclaimers that Normal Mode has.
+This is a <u>Multi-Phase timer</u>, activating when entering Minister Li's platform once combat has begun, and ends on instance leave or a wipe. This timer has the same disclaimers that Normal Mode has.
 
 <b><i>In addition to all of Normal Mode's features,</b></i> this timer provides:
 
@@ -76,17 +77,15 @@ This is a <b>Multi-Phase timer</b>, activating when entering Minister Li's platf
 - Additional Warnings, detailing incoming mechanic sets.    
 - Different timings to adapt to Challenge Mode's changes.
 
-<h2><img src="https://assets.gw2dat.com/2700772.png" width="30" height="30"> Harvest Temple</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/B10-Default.png" width="30" height="30"> Harvest Temple</h2>
 
 <h2>About</h2>
 
-This is a comprehensive **Multi-Phase, Hotkey timer**, activating on combat start, and ending on instance leave or a wipe. It provides notifications on boss attacks, boon and void pool applications, markers for attack indication, and much more. It's designed to provide non-group specific information so it can be run alongside any additional user-created timer packs for void pool drop locations, spread locations, portal locations, etc.    
+This is a comprehensive <u>Multi-Phase, Hotkey timer</u>, activating on combat start, and ending on instance leave or a wipe. It provides notifications on boss attacks, boon and void pool applications, markers for attack indication, and much more. It's designed to provide non-group specific information so it can be run alongside any additional user-created timer packs for void pool drop locations, spread locations, portal locations, etc.    
 
 The timer properly transitions through phases when you use the hotkey when a Heart has been purified, and when a Dragon dies (in other words, when a phase finishes).    
 
 The timer enforces a 0.5s grace period (meaning you have 0.5s to activate the hotkey when a Heart is purified and when a Dragon dies).
-
----
 
 <h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/Dragon%20Orb%20Spawns.png" width="20" height="20"> Purifications</h2>
 
@@ -219,15 +218,22 @@ Yes and no. I provide no information as to, for example, when the exact timings 
 
 The timer resets in a small circle at the spot where you 'retry from checkpoint'. While the circle is fairly small, there is a chance you can run into it, most notably during Primordus's second spread, and dealing with Soo-Won's Void Pools. The reset works the way it does to ensure that the timer still functions even when you're dead. If it gets annoying, or you can't work around it, you can do the following:    
 
-<b>1.)</b> Extract `Hero.Timer.Pack.zip` into the `/timers` directory (so for example it'd look like: `/timers/StrB10 - Harvest Temple CM.bhtimer`) and delete the `.zip`.    
+<b>1.)</b> Extract `Hero.Timer.Pack.zip` into the `/timers` directory (so for example it'd look like: `/timers/S_B10 - Harvest Temple CM.bhtimer`) and delete the `.zip`.    
 <b>2.)</b> Open the Harvest Temple CM `.bhtimer` into a text editor (it's just a `.json` file).    
 <b>3.)</b> In the `"reset"` section towards the top, in it's `"position": [X, Z, Y],`, change the first number to be something quite large, and save. What this does is move the reset point to a spot in the instance that you would never go to. What it also means is when a wipe occurs, you must spam your timer hotkey until notifications no longer display (which 'resets' the timer).    
 <b>3.5.)</b> <i>Optional: Re-zip all the timers and the `/data` folder.</i>    
 <b>4.)</b> Reload Blish HUD, and you're done.    
 
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B11/B11-Default.png" width="30" height="30"> Old Lion's Court: Challenge Mode</h2>
 
+This is a <u>Multi-Phase, Hotkey timer</u>, activating on combat start, and ending on instance leave, a wipe, or pressing the hotkey again when out of combat. 
 
+This timer properly transitions through the 3 phases of Challenge Mode by activating the hotkey when "Prototype Indigo" dies (60% / 20%).
 
-
-
-
+- Alerts each phase to let you know which phase of the timer you're currently on.
+- Warnings for how long each Knight takes to spawn during the Breakbar Puzzle.
+- Warnings for how long you have to solve the Breakbar Puzzle and get to the safe spot.
+- Warnings for how long each Knight takes to spawn after the Breakbar Puzzle.
+- Markers denoting the spawn locations of Knights after the Breakbar Puzzle for Phases 2 and 3.
+- Warnings for when Breakbar Watchknights will spawn during each phase.
+- Warnings for how long you have to Break each Knight / Be in the safe zone.
