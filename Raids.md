@@ -17,9 +17,9 @@
 > 13. [Qadim](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-qadim)    
 
 <!-- ==================== SABETHA THE SABOTEUR ================================================================= -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Sabetha the Saboteur</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Sabetha.png" width="30" height="30" > Sabetha the Saboteur</h2>
 
-These are <b>Single-Phase timers</b>, activating when combat begins, and ending on instance leave, a wipe, or when entering the post-fight bridge to the prisoner area.
+These are <u>Single-Phase timers</u>, activating when combat begins, and ending on instance leave, a wipe, or when entering the post-fight bridge to the prisoner area.
 
 <h3>All Cannons</h3>
 
@@ -28,14 +28,14 @@ These are <b>Single-Phase timers</b>, activating when combat begins, and ending 
 
 <h3>Specific Cannons</h3>
 
-- A Warning for each relevant cannon location.    
+- A Warning each cannon location, with a different colored warning for 1/3 and 2/4 cannons.
 - An Alert to go to the cannon launch pad.
 - A Trail leading to each relevant cannon location.
 
 <!-- ==================== SLOTHASOR ============================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Slothasor</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Slothasor.png" width="30" height="30"> Slothasor</h2>
 
-This is a <b>Single-Phase timer</b>, activating when combat begins, and ending on instance leave, a wipe, or on player death.
+This is a <u>Single-Phase timer</u>, activating when combat begins, and ending on instance leave, a wipe, or on player death.
 
 - A Warning for each edible mushroom spawn.    
 - An Alert when an edible mushroom has spawned.    
@@ -44,29 +44,30 @@ This is a <b>Single-Phase timer</b>, activating when combat begins, and ending o
 - Alerts when someone has Volatile Poison.
 
 <!-- ==================== BANDIT TRIO ============================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Bandit Trio</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Narella.png" width="30" height="30"> Bandit Trio</h2>
 
-This is a <b>Single-Phase timer</b>, activating when combat begins, and ending on instance leave, a wipe, or player death.
+This is a <u>Single-Phase timer</u>, activating when combat begins, and ending on instance leave, a wipe, or player death.
 
 - A Warning for each Boss spawn.    
 - Warnings when Bandit Saboteurs spawn.    
 - Warnings for Mortars.
 
 <!-- ==================== MATTHIAS ============================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Matthias</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Matthias.png" width="30" height="30"> Matthias</h2>
 
-This is a <b>Single-Phase timer</b>, activating when combat begins, and ending on instance leave, a wipe, or leaving Matt's arena.
+This is a <u>Single-Phase timer</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving Matt's arena.
 
 - Warnings for Corruption applications.    
-- An Alert for Corruption locations.    
-  \*Optional: Markers for corruption locations.    
-  \*Optional: Trails for corruption locations.    
-- Warnings for the first 4 Sacrifices.
+- An Alert for Corrupted individuals to "Move" off group.
+- Warnings for the first 4 Sacrifices:
+  - Warnings for when the next Sacrifice will happen.
+  - Warnings for the time when Sacrifice is picked until Sacrificed.
+  - Warnings for how long you have to free the Sacrifice.
 
 <!-- ==================== XERA ================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Xera</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Xera.png" width="30" height="30"> Xera</h2>
 
-This is a <b>Multi-Phase timer</b>, activating when combat begins and entering Xera's large middle platform, and ending on instance leave, a wipe, or falling too far down.
+This is a <u>Multi-Phase timer</u>, activating when combat begins and entering Xera's large middle platform, and ending on instance leave, a wipe, or falling too far down.
 
 - Warnings for Gravity Wells.    
 - An Alert to move out of the Gravity Well beforehand.
@@ -77,25 +78,17 @@ This is a <b>Multi-Phase timer</b>, activating when combat begins and entering X
   \*Since tanking locations vary depending on the group's breakbar speed, these may become inaccurate over time.
 
 <!-- ==================== CAIRN THE INDOMITABLE ====================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Cairn the Indomitable</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Cairn.png" width="30" height="30"> Cairn the Indomitable</h2>
 
-These are <b>Single-Phase timers</b>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena. There are two specific agony strategies supported; both can be found in my [Marker Pack](https://github.com/QuitarHero/Heros-Marker-Pack).
+This is a <u>Single-Phase timer</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena.
 
-<h3>All Agony</h3>
-
-- A Warning for each agony application.    
-- An alert for the agonized player to leave the group.
-
-<h3>Specific Agony</h3>
-
-- A Warning for each agony application.    
-- An Alert to move to your spot.    
-- A Marker for where to stand when agonized.
+- Warnings for each agony application.    
+- Warnings for how long each agony lasts.
 
 <!-- ==================== MURSAAT OVERSEER ====================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Mursaat Overseer</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/MO.png" width="30" height="30"> Mursaat Overseer</h2>
 
-These are <b>Single-Phase timers</b>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena.
+These are <u>Single-Phase timers</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena.
 
 <h3>Dispel</h3>
 
@@ -108,14 +101,9 @@ These are <b>Single-Phase timers</b>, activating when combat begins, and ending 
 - An Alert to move into your Blue Square.
 
 <!-- ==================== SAMAROG ====================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Samarog</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Samarog.png" width="30" height="30"> Samarog</h2>
 
-These are <b>Single-Phase timers</b>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena (there is a bit of wiggle room for timers to persist if thrown into the instant-kill spikes).
-
-<h3>Spear Spawns</h3>
-
-- A Warning when Spears will spawn.    
-- An Alert when Spears are spawning.
+These are <u>Single-Phase timers</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena (there is a bit of wiggle room for timers to persist if thrown into the instant-kill spikes).
 
 <h3>Challenge Mode</h3>
 
@@ -125,9 +113,9 @@ These are <b>Single-Phase timers</b>, activating when combat begins, and ending 
 - Warnings for each Inevitable Betrayal.
 
 <!-- ==================== DEIMOS ====================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Deimos</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Deimos.png" width="30" height="30"> Deimos</h2>
 
-These are <b>Hotkey timers</b>, which are activated by pressing their respective hotkeys once combat has begun, and end when you leave the instance, a wipe, or press their respective hotkeys again.
+These are <u>Hotkey timers</u>, which are activated by pressing their respective hotkeys once combat has begun, and end when you leave the instance, a wipe, or press their respective hotkeys again.
 
 <h3>Unnatural Signet</h3>
 
@@ -142,40 +130,47 @@ These are <b>Hotkey timers</b>, which are activated by pressing their respective
 - An Alert when to move out of a spawned oil.
 
 <!-- ==================== SOULLESS HORROR ====================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Soulless Horror</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/SH.png" width="30" height="30"> Soulless Horror</h2>
 
-This is a <b>Hotkey timer</b>, activating when its hotkey is pressed once combat has begun, and ending when you leave the instance, a wipe, or by pressing the hotkey again.
+This is a <u>Hotkey timer</u>, activating when its hotkey is pressed once combat has begun, and ending when you leave the instance, a wipe, or by pressing the hotkey again.
 
 - A Warning for each Golem Spawn.
 - An Alert when a Golem has spawned.
 
 <!-- ==================== DHUUM =============================================================== -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Dhuum</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Dhuum.png" width="30" height="30"> Dhuum</h2>
 
-Most are <b>Single-Phase timers</b>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena.    
-Dhuum's Shackles is a <b>Hotkey timer</b>, activating when pressing its hotkey once combat has begun, and ending on instance leave, a wipe, or pressing the hotkey again.
+Most are <u>Single-Phase timers</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena.    
+Dhuum's Shackles is a <u>Hotkey timer</u>, activating when pressing its hotkey once combat has begun, and ending on instance leave, a wipe, or pressing the hotkey again.
 
-<h3>Boss Attacks</h3>
+<h3>Boss Attacks, Spawns, Afflictions</h3>
 
-- Warnings for Death Mark.    
-- An Alert to move out of Death Mark's radius.    
-- Warnings for Greater Death Mark and it's duration.    
-- An Alert before Greater Death Mark to Look at Dhuum.    
-- An Alert when newly afflicted players can stay on group.
+- Warnings for Enforcer spawns.
+- Warnings for Dhuum's spawn.
+- Warnings for Death Mark (Dip) and approximately how long you have to "Move".
+- Warnings for Greater Death Mark (Succ) and how long it lasts.
+- Warnings when Afflictions begin their applications on players after each GDM and after Dhuum spawns, as well as when it's safe to hold afflictions.
 
-<h3>Golem Spawns</h3>
+<h3>Messenger Spawns</h3>
 
-- Warnings for the Golem Spawns after the first 2m 30s of the fight.    
-- An Alert when the Golem has spawned.
+This is a more complex timer that uses less-known (or rather unutilized) knowledge, so here's how it works:    
+
+Messengers spawn at variable times, but each individual spawn can only spawn within a several second time-span. All warnings provided use an averaged spawn time as a result, with the markers fading out at approximately their minimum spawn timing (which is usually 3 seconds before the average).    
+
+Additionally, when a player goes and collects orbs when performing their green duty, there is the normal "Big Orb," or the one that all green people need to get to prevent additional Enforcers from spawning, but also a "Medium Orb," (or whatever you call it), which prevents 1 Messenger from spawning. Many players struggle to collect all 5 orbs when performing their green duty, so to ask to or not to collect Medium Orbs may be out of the question. As such, on each marker there are circles above the golem icon, akin to what an "Orb" would look like. It is your job at the Messenger Kiter to internalize every kill-attempt how many Medium Orbs are collected during the pre-phase (and afterwards), as it could easily be the additional factor later in the fight whether the group succeeds or fails.
+
+For example, if exactly 1 "Medium Orb" was collected during the pre-phase, that means you know for a fact that the first main-fight Messenger spawn - assuming G3 didn't or couldn't get the Medium Orb during their green - will spawn right in front of the group (assuming normal pug tanking strategy), instead of the opposite side of the group if 0 Medium Orbs were collected. This means that it is very easy for another player to take aggro of that Messenger away from you, and can lead them to forgetting to pick up their Soul, affect player pathing to clear Star's (Door) Reaper of spiders, affect the Tank's movement to get to the other side of Dhuum during GDM, or can lead you as the kiter to not focus on cleansing / assisting the group at the beginning of GDM as you scramble to take aggro of the Messenger. All and more possible issues during GDM, in addition to anything that happens beforehand, such as a player away from group as they didn't trust they could hold Affliction or simply couldn't, or Shackles happening ~6s before GDM, can result in one of several possible snowball effects that Dhuum can create.
+
+- Warnings for each Messenger spawn.
+- Markers for each potential Messenger spawn.
 
 <h3>All Greens</h3>
 
-- Warnings for each Green spawn and which player it's for.    
-- Warnings for the next green location.
+- Warnings for every green spawn and which numbered green it's for.
 
 <h3>Specific Greens</h3>
 
-- Warnings for each relevant Green spawn and where to go.    
+- Warnings for every green spawn, with different colored warnings for the specific green.
 - A Trail, leading to the next green when it's almost time to go.
 - Markers where the next green location is.    
 - A Warning for the time remaining to collect your orbs.
@@ -186,20 +181,18 @@ Dhuum's Shackles is a <b>Hotkey timer</b>, activating when pressing its hotkey o
 - An Alert when Shackles need to move away from one another.
 
 <!-- ==================== TWIN LARGOS ============================================================ -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Twin Largos</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Nikare.png" width="30" height="30"> Twin Largos</h2>
 
-These are <b>Multi-Phase timers</b>, activating when combat begins, and ending on instance leave, a wipe, or moving too far away from the active platform.
+These are <u>Multi-Phase timers</u>, activating when combat begins, and ending on instance leave, a wipe, or moving too far away from the active platform.
 
 - A Warning for the next breakbar.    
 - An Alert to break the bar.
 
 <!-- ==================== QADIM ============================================================ -->
-<h2><img src="https://assets.gw2dat.com/1302679.png" width="30" height="30"> Qadim</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Lamp.png" width="30" height="30"> Qadim</h2>
 
-Lamp1/2/3 is a <b>Multi-Phase timer</b>, activating when entering the Lamp for the first time once combat begins, and ending on instance leave, a wipe, or leaving the arena.    
-Lamp3 only is a <b>Single-Phase timer</b>, activating when entering the Lamp for the first time once combat begins, and ending on instance leave, a wipe, or leaving the lamp's area.
+Lamp1/2/3 is a <u>Multi-Phase timer</u>, activating when entering the Lamp for the first time once combat begins, and ending on instance leave, a wipe, or leaving the arena.    
+Lamp3 only is a <u>Single-Phase timer</u>, activating when entering the Lamp for the first time once combat begins, and ending on instance leave, a wipe, or leaving the lamp's area.
 
 - Warnings for the time until the next breakbar.    
 - Markers for the best path through the Lamp maze for each phase.
-
-
