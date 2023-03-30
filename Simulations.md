@@ -164,16 +164,16 @@ All Void Pool locations provided are based on what my group performed when we go
 If you would like to change any location, here's how you can go about it:
 
 <b>1.)</b> Extract `Hero.Timer.Pack.zip` into the `/timers` directory, so all the `.bhtimer` files are visible.    
-It should look like: `/timers/StrB10 - Simulation - Void Pools 1.bhtimer`.    
+It should look like: `/timers/S_B10 - Simulation - Void Pools 1.bhtimer`.    
 Then, open the first or second timer up in a text/code editor.    
 <b>2.)</b> In the `"phases"` section, you will see several phases for Purifications and Dragonvoids; find the dragon(s) you would like to edit.    
-An example: Soo-Won P1 VP1's [Markers](https://github.com/QuitarHero/Hero-Timers/blob/577bbe7346bf74d26d79ea0c0ec166446a4fb534/timers/StrB10%20-%20Simulation%20-%20Void%20Pools%201.bhtimer#L353-L362) and [Direction](https://github.com/QuitarHero/Hero-Timers/blob/577bbe7346bf74d26d79ea0c0ec166446a4fb534/timers/StrB10%20-%20Simulation%20-%20Void%20Pools%201.bhtimer#L396-L399).    
+An example: Soo-Won P1 VP1's [Markers](https://github.com/QuitarHero/Hero-Timers/blob/a0b2eccaf2da3a5de0737577b8fa5ca380cc1f7f/timers/S_B10%20-%20Simulation%20-%20Void%20Pools%201.bhtimer#L353-L362) and [Direction](https://github.com/QuitarHero/Hero-Timers/blob/a0b2eccaf2da3a5de0737577b8fa5ca380cc1f7f/timers/S_B10%20-%20Simulation%20-%20Void%20Pools%201.bhtimer#L396-L399).    
 
 <b>3.) Markers</b> (Arrow and area circles)    
 <b>3.1.)</b> Download the Mumble-link module within Blish HUD.    
 <b>3.2.)</b> Enter a Harvest Temple instance, and walk to the spot on the arena you want the center of the Void Pool to be.    
 <b>3.3.)</b> Toggle the Mumble-Link module's UI on, and click on the numbers to the right of: `XYZ:`. You will get a "Copied!" notification on screen, meaning the numbers have been copied to your clipboard.    
-<b>3.4.)</b> In the `.bhtimer` file, find each marker's `"position": [X, Z, Y],` ([Example](https://github.com/QuitarHero/Hero-Timers/blob/main/timers/StrB10%20-%20Simulation%20-%20Void%20Pools%201.bhtimer#L353-L362:~:text=%22position%22%3A%20%5B6.66952%2C%20%2D483.507%2C%20392.7156%5D%2C)).    
+<b>3.4.)</b> In the `.bhtimer` file, find each marker's `"position": [X, Z, Y],` ([Example](https://github.com/QuitarHero/Hero-Timers/blob/main/timers/S_B10%20-%20Simulation%20-%20Void%20Pools%201.bhtimer#L353-L362:~:text=%22position%22%3A%20%5B6.66952%2C%20%2D483.507%2C%20392.7156%5D%2C)).    
 <i>`X` and `Z` changes it's location on the ground, while `Y` changes the verticality.</i>    
 <b>3.5.)</b> Overwrite each marker's `X` and `Z` values with the coordinates copied from the Mumble-Link module.    
 Example:    
@@ -183,7 +183,7 @@ New position: `"position": [12.9878987, -520.1234321, 392.7687],`
 <b>3.6.)</b> Save, and either click on the "reload" icon on the timer, disable and re-enable the module, or restart Blish HUD.    
 
 <b>4.) Directions</b> (The leading arrow from your position to where the VP is when it's time to drop it)    
-<b>4.1.)</b> Continuing from the above directions, in the `.bhtimer` file, find the `"destination": [X, Z, Y],` in the `"directions"` section ([Example](https://github.com/QuitarHero/Hero-Timers/blob/main/timers/StrB10%20-%20Simulation%20-%20Void%20Pools%201.bhtimer#L353-L362:~:text=%22destination%22%3A%20%5B6.66952%2C%20%2D483.507%2C%20391.7156%5D%2C)).    
+<b>4.1.)</b> Continuing from the above directions, in the `.bhtimer` file, find the `"destination": [X, Z, Y],` in the `"directions"` section ([Example](https://github.com/QuitarHero/Hero-Timers/blob/main/timers/S_B10%20-%20Simulation%20-%20Void%20Pools%201.bhtimer#L353-L362:~:text=%22destination%22%3A%20%5B6.66952%2C%20%2D483.507%2C%20391.7156%5D%2C)).    
 <b>4.2.)</b> Overwrite the destination's `X` and `Z` values with the coordinates copied from the Mumble-Link module.    
 Example:    
 Current direction: `"destination": [-1.234321234, -517.898789, 392.7687],`    
