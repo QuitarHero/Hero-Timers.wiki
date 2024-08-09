@@ -17,9 +17,9 @@
 > 13. [Qadim](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-qadim)    
 
 <!-- ==================== SABETHA THE SABOTEUR ================================================================= -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Sabetha.png" width="30" height="30" > Sabetha the Saboteur</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Sabetha.png" width="30" height="30" > Sabetha the Saboteur</h2>
 
-These are <u>Single-Phase timers</u>, activating when combat begins, and ending on instance leave, a wipe, or when entering the post-fight bridge to the prisoner area.
+These are <u>Automatic timers</u>, activating on combat start, and ending on instance leave, a wipe, or when entering the post-fight bridge to the prisoner area.
 
 <h3>All Cannons</h3>
 
@@ -33,9 +33,9 @@ These are <u>Single-Phase timers</u>, activating when combat begins, and ending 
 - A Trail leading to each relevant cannon location.
 
 <!-- ==================== SLOTHASOR ============================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Slothasor.png" width="30" height="30"> Slothasor</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Slothasor.png" width="30" height="30"> Slothasor</h2>
 
-This is a <u>Single-Phase timer</u>, activating when combat begins, and ending on instance leave, a wipe, or on player death.
+This is an <u>Automatic timer</u>, activating when combat begins, and ending on instance leave, a wipe, or on player death.
 
 - A Warning for each edible mushroom spawn.    
 - An Alert when an edible mushroom has spawned.    
@@ -44,18 +44,18 @@ This is a <u>Single-Phase timer</u>, activating when combat begins, and ending o
 - Alerts when someone has Volatile Poison.
 
 <!-- ==================== BANDIT TRIO ============================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Narella.png" width="30" height="30"> Bandit Trio</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Narella.png" width="30" height="30"> Bandit Trio</h2>
 
-This is a <u>Single-Phase timer</u>, activating when combat begins, and ending on instance leave, a wipe, or player death.
+This is an <u>Automatic timer</u>, activating when combat begins, and ending on instance leave, a wipe, or player death.
 
 - A Warning for each Boss spawn.    
 - Warnings when Bandit Saboteurs spawn.    
 - Warnings for Mortars.
 
 <!-- ==================== MATTHIAS ============================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Matthias.png" width="30" height="30"> Matthias</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Matthias.png" width="30" height="30"> Matthias</h2>
 
-This is a <u>Single-Phase timer</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving Matt's arena.
+This is an <u>Automatic timer</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving Matt's arena.
 
 - Warnings for Corruption applications.    
 - An Alert for Corrupted individuals to "Move" off group.
@@ -65,9 +65,9 @@ This is a <u>Single-Phase timer</u>, activating when combat begins, and ending o
   - Warnings for how long you have to free the Sacrifice.
 
 <!-- ==================== XERA ================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Xera.png" width="30" height="30"> Xera</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Xera.png" width="30" height="30"> Xera</h2>
 
-This is a <u>Multi-Phase timer</u>, activating when combat begins and entering Xera's large middle platform, and ending on instance leave, a wipe, or falling too far down.
+This is an <u>Automatic timer</u>, activating when combat begins and entering Xera's large middle platform, and ending on instance leave, a wipe, or falling too far down.
 
 - Warnings for Gravity Wells.    
 - An Alert to move out of the Gravity Well beforehand.
@@ -78,17 +78,17 @@ This is a <u>Multi-Phase timer</u>, activating when combat begins and entering X
   \*Since tanking locations vary depending on the group's breakbar speed, these may become inaccurate over time.
 
 <!-- ==================== CAIRN THE INDOMITABLE ====================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Cairn.png" width="30" height="30"> Cairn the Indomitable</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Cairn.png" width="30" height="30"> Cairn the Indomitable</h2>
 
-This is a <u>Single-Phase timer</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena.
+This is an <u>Automatic timer</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena.
 
 - Warnings for each agony application.    
 - Warnings for how long each agony lasts.
 
 <!-- ==================== MURSAAT OVERSEER ====================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/MO.png" width="30" height="30"> Mursaat Overseer</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/MO.png" width="30" height="30"> Mursaat Overseer</h2>
 
-These are <u>Single-Phase timers</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena.
+These are <u>Automatic timers</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena.
 
 <h3>Dispel</h3>
 
@@ -101,9 +101,9 @@ These are <u>Single-Phase timers</u>, activating when combat begins, and ending 
 - An Alert to move into your Blue Square.
 
 <!-- ==================== SAMAROG ====================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Samarog.png" width="30" height="30"> Samarog</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Samarog.png" width="30" height="30"> Samarog</h2>
 
-These are <u>Single-Phase timers</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena (there is a bit of wiggle room for timers to persist if thrown into the instant-kill spikes).
+This is an <u>Automatic timer</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena (<i>there is a bit of wiggle room for timers to persist if thrown into the instant-kill spikes</i>).
 
 <h3>Challenge Mode</h3>
 
@@ -113,35 +113,37 @@ These are <u>Single-Phase timers</u>, activating when combat begins, and ending 
 - Warnings for each Inevitable Betrayal.
 
 <!-- ==================== DEIMOS ====================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Deimos.png" width="30" height="30"> Deimos</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Deimos.png" width="30" height="30"> Deimos</h2>
 
-These are <u>Hotkey timers</u>, which are activated by pressing their respective hotkeys once combat has begun, and end when you leave the instance, a wipe, or press their respective hotkeys again.
+These are <u>Hotkey timers</u>, which are activated by pressing their respective hotkeys, and end when you leave the instance, a wipe, or press their respective hotkeys again.
 
 <h3>Unnatural Signet</h3>
 
-<i>Note: This assumes 0% Alacrity on Saul!</i>
+Activate when Saul does his first Unnatural Signet (<i>Note: This assumes 0% Alacrity on Saul!</i>).
 
 - A Warning until Saul does his next Unnatural Signet.    
 - An Alert when the burst window is active.
 
 <h3>Oils</h3>
 
+Activate when Deimos reaches 60% health.
+
 - A Warning for each Oil spawn.    
 - An Alert when to move out of a spawned oil.
 
 <!-- ==================== SOULLESS HORROR ====================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/SH.png" width="30" height="30"> Soulless Horror</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/SH.png" width="30" height="30"> Soulless Horror</h2>
 
-This is a <u>Hotkey timer</u>, activating when its hotkey is pressed once combat has begun, and ending when you leave the instance, a wipe, or by pressing the hotkey again.
+This is a <u>Hotkey timer</u>, activating when its hotkey is pressed once Soulless Horror reaches 90% health, and ending when you leave the instance, a wipe, or by pressing the hotkey again.
 
 - A Warning for each Golem Spawn.
 - An Alert when a Golem has spawned.
 
 <!-- ==================== DHUUM =============================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Dhuum.png" width="30" height="30"> Dhuum</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Dhuum.png" width="30" height="30"> Dhuum</h2>
 
-Most are <u>Single-Phase timers</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena.    
-Dhuum's Shackles is a <u>Hotkey timer</u>, activating when pressing its hotkey once combat has begun, and ending on instance leave, a wipe, or pressing the hotkey again.
+Most are <u>Automatic timers</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena.    
+Dhuum's Shackles is a <u>Hotkey timer</u>, activating when pressing its hotkey once Dhuum reaches 60% health, and ending on instance leave, a wipe, or pressing the hotkey again.
 
 <h3>Boss Attacks, Spawns, Afflictions</h3>
 
@@ -181,18 +183,17 @@ For example, if exactly 1 "Medium Orb" was collected during the pre-phase, that 
 - An Alert when Shackles need to move away from one another.
 
 <!-- ==================== TWIN LARGOS ============================================================ -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Nikare.png" width="30" height="30"> Twin Largos</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Nikare.png" width="30" height="30"> Twin Largos</h2>
 
-These are <u>Multi-Phase timers</u>, activating when combat begins, and ending on instance leave, a wipe, or moving too far away from the active platform.
+These are <u>Automatic timers</u>, activating when combat begins, and ending on instance leave, a wipe, or moving too far away from the active platform.
 
 - A Warning for the next breakbar.    
 - An Alert to break the bar.
 
 <!-- ==================== QADIM ============================================================ -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Raids/Lamp.png" width="30" height="30"> Qadim</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Lamp.png" width="30" height="30"> Qadim</h2>
 
-Lamp1/2/3 is a <u>Multi-Phase timer</u>, activating when entering the Lamp for the first time once combat begins, and ending on instance leave, a wipe, or leaving the arena.    
-Lamp3 only is a <u>Single-Phase timer</u>, activating when entering the Lamp for the first time once combat begins, and ending on instance leave, a wipe, or leaving the lamp's area.
+These are <u>Automatic Timers</u>, activating when entering the Lamp for the first time, and ending on instance leave, a wipe, or leaving the arena.
 
 - Warnings for the time until the next breakbar.    
 - Markers for the best path through the Lamp maze for each phase.
