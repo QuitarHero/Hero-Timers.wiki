@@ -37,7 +37,7 @@ The Harvest Temple Challenge Mode Simulation is a re-creation of the full encoun
 
 All of the following have the following features in their respective phases, where relevant.
 
-<h4><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/B10-Default.png" width="20" height="20"> Dragonvoid Phases</h4>
+<h4><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/B10-Default.png" width="20" height="20"> Dragonvoid Phases</h4>
 
 - When the Dragonvoid spawns (and is attackable).    
 - When the Dragonvoid acquires boons.    
@@ -50,7 +50,7 @@ All of the following have the following features in their respective phases, whe
 - Markers before 'Share the Void' happens displaying their location beforehand.    
 - Markers during 'Share the Void' displaying where the next set are located.    
 
-<h4><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/Dragon%20Orb%20Spawns.png" width="20" height="20"> Purification Phases</h4>
+<h4><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/Dragon%20Orb%20Spawns.png" width="20" height="20"> Purification Phases</h4>
 
 - When and where Void Melters, Champions, and the Heart spawn in.    
 - When Void Discharges happen and at which discharge Voidwalker loses eligibility.    
@@ -58,7 +58,7 @@ All of the following have the following features in their respective phases, whe
 - Where the first 'Share the Void' set will be in the following Dragonvoid.    
 - All expanding Side Orbs.
 
-<h3><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/D1-Void%20Pool.png" width="20" height="20"> Jormag</h3>
+<h3><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/D1-Void%20Pool.png" width="20" height="20"> Jormag</h3>
 
 - When both variants of Jormag's "Breath of Jormag" happen and how long they last.    
 - When Jormag's "Lightning of Jormag" happens and how long it lasts.    
@@ -67,14 +67,14 @@ All of the following have the following features in their respective phases, whe
 - An animation for Jormag's swirl 'Void Pool' Breath.    
 - An animation for Jormag's three 'Spread' Breaths.
 
-<h3><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/D2-Void%20Pool.png" width="20" height="20"> Primordus</h3>
+<h3><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/D2-Void%20Pool.png" width="20" height="20"> Primordus</h3>
 
 - When "Jaws of Destruction" happens, how long to move out of it's area of effect, and how long until the damaging AoE dissipates.    
 - When "Lava Slam" happens.      
 - An animation for Primordus's Jaws of Destruction.    
 - An animation for Primordus's Lava Slam.
 
-<h3><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/D3-Void%20Pool.png" width="20" height="20"> Kralkatorrik</h3>
+<h3><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/D3-Void%20Pool.png" width="20" height="20"> Kralkatorrik</h3>
 
 - When 'Branding Beams' happen and how long they last.    
 - When 'Crystal Barrage' happens and how long they last.    
@@ -82,14 +82,14 @@ All of the following have the following features in their respective phases, whe
 - An animation for Kralkatorrik's Right Side Beam.    
 - An animation for Kralkatorrik's Center Beam.
 
-<h3><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/D4-Void%20Pool.png" width="20" height="20"> Mordremoth</h3>
+<h3><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/D4-Void%20Pool.png" width="20" height="20"> Mordremoth</h3>
 
 - When 'Poison Roar' happens and how long until general impact.    
 - When 'Shock Waves' happen and how long until each spawn.    
 - Markers for each 'Poison Roar' pre-spawn locations, actual spawn locations, and when they're actually impacted.    
 - An animated Shock Wave each time it happens, with it's corresponding Attack Indicator.
 
-<h3><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/D5-Void%20Pool.png" width="20" height="20"> Zhaitan</h3>
+<h3><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/D5-Void%20Pool.png" width="20" height="20"> Zhaitan</h3>
 
 - When 'Zhaitan's Reach' spawn in.    
 - When 'Putrid Deluge' indicator circles spawn, how long to move out of them, and how long it lasts.    
@@ -99,7 +99,7 @@ All of the following have the following features in their respective phases, whe
 - Markers for the Claw Slam attack.    
 - An animation for the Scream of Zhaitan attack.
 
-<h3><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/D1-Void%20Pool.png" width="20" height="20"> Soo-Won P1 & P2</h3>
+<h3><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/D1-Void%20Pool.png" width="20" height="20"> Soo-Won P1 & P2</h3>
 
 - When 'Magic Hail' happens and how long until completion.    
 - When 'Tsunami Wave' happens and how long until the wave is approximately at or past the far 'Share the Void'.    
@@ -132,13 +132,13 @@ All of the following have the following features in their respective phases, whe
 
 Addon timers are optional timers that have unique features, either requiring separate timers to function correctly, or are variable and for ease of access have been put into separate timers. They can be run alongside the Main Simulation, functioning the same. Some addon timers require the use of 'Hotkey 1'; it's purpose being that some mechanics, such as Skullpiercer spawns and Dragon Orbs, persist over multiple phases, but then are irrelevant afterwards; pressing 'Hotkey 1' will toggle off the feature and the timer will remain "inactive" until reset.
 
-<h3><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/Void.png" width="20" height="20"> Enemy Spawns 1</h3>
+<h3><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/Void.png" width="20" height="20"> Enemy Spawns 1</h3>
 
 - Warnings for Void Stormseers spawns during Jormag.    
 - Warnings for Void Enemy spawns starting from the beginning of Soo-Won.    
 <i>Soo-Won enemy spawns supports a total of 10 minutes of spawns.</i>
 
-<h3><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/Plush%20Mordy.png" width="20" height="20"> Enemy Spawns 2</h3>
+<h3><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/Plush%20Mordy.png" width="20" height="20"> Enemy Spawns 2</h3>
 
 - Warnings for Void Skullpiercer spawns, starting from Purification 2.
 
@@ -146,7 +146,7 @@ Addon timers are optional timers that have unique features, either requiring sep
 
 All Void Pool locations provided are based on what my group performed when we got our kill, and all last four minutes.    
 
-<h4><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/D4-Void%20Pool.png" width="20" height="20"> Void Pools 1</h4>
+<h4><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/D4-Void%20Pool.png" width="20" height="20"> Void Pools 1</h4>
 
 - Jormag's first 2 Void Pools.    
 - Primordus's first 2 Void Pools.    
@@ -155,7 +155,7 @@ All Void Pool locations provided are based on what my group performed when we go
 - Zhaitan's first 3 Void Pools.    
 - Soo-Won P1's first 4 Void Pools.
 
-<h4><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/D1-Void%20Pool.png" width="20" height="20"> Void Pools 2</h4>
+<h4><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/D1-Void%20Pool.png" width="20" height="20"> Void Pools 2</h4>
 
 - Soo-Won P2's first 5 Void Pools.
 

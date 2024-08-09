@@ -17,19 +17,20 @@
 > 3.6. [Mordremoth](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-mordremoth)    
 > 3.7. [Zhaitan](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-zhaitan)    
 > 3.8. [Soo-Won](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-soo-won)    
-> 3.9. [F.A.Q.](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#frequently-asked-questions)
-> 4. <b>[Old Lion's Court (CM)](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-old-lions-court-challenge-mode)</b>
+> 3.9. [F.A.Q.](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#frequently-asked-questions)  
+> 4. <b>[Old Lion's Court (CM)](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-old-lions-court-challenge-mode)</b>  
+> 5. <b>[The Temple of Febe (CM)](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes#-the-temple-of-febe-challenge-mode)</b>  
 
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B7/B7-Default.png" width="30" height="30"> Aetherblade Hideout</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B7/B7-Default.png" width="30" height="30"> Aetherblade Hideout</h2>
 
-This is a <u>Single-Phase timer</u>, activating when combat begins, and ending on instance leave or a wipe.
+This is an <u>Automatic timer</u>, activating when combat begins, and ending on instance leave or a wipe.
 
 - Warnings for the three types of initial boon rip the encounter can do.
 
 <!-- ==================== KO: NORMAL MODE ================================================================= -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B9/B9-Default.png" width="30" height="30"> Kaineng Overlook: Normal Mode</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B9/B9-Default.png" width="30" height="30"> Kaineng Overlook: Normal Mode</h2>
 
-This is a <u>Multi-Phase timer</u>, activating when you enter Minister Li's platform once combat has begun, and ends on instance leave or a wipe. Trio and Duo Phases are activated when Minister Li throws the group back to the main platform, and Minister Li's timers are activated when re-entering his platform. Due to the fact that the timer relies on <i>your entry</i> into an area, Minister Li's timers may be inaccurate if you are either not the first to arrive, or don't go up with the group. The Trio and Duo Phases are unaffected by this, as everyone enters the main platform at the same time.
+This is an <u>Automatic timer</u>, activating when you enter Minister Li's platform once combat has begun, and ends on instance leave or a wipe. Trio and Duo Phases are activated when Minister Li throws the group back to the main platform, and Minister Li's timers are activated when re-entering his platform. Due to the fact that the timer relies on <i>your entry</i> into an area, Minister Li's timers may be inaccurate if you are either not the first to arrive, or don't go up with the group. The Trio and Duo Phases are unaffected by this, as everyone enters the main platform at the same time.
 
 <h3>Minister Li</h3>
 
@@ -64,9 +65,9 @@ This is a <u>Multi-Phase timer</u>, activating when you enter Minister Li's plat
 - A Warning for The Sniper's Jade Laser Shot attack.
 
 <!-- ==================== KO: CHALLENGE MODE ================================================================= -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B9/B9-Default.png" width="30" height="30"> Kaineng Overlook: Challenge Mode</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B9/B9-Default.png" width="30" height="30"> Kaineng Overlook: Challenge Mode</h2>
 
-This is a <u>Multi-Phase timer</u>, activating when entering Minister Li's platform once combat has begun, and ends on instance leave or a wipe. This timer has the same disclaimers that Normal Mode has.
+This is an <u>Automatic timer</u>, activating when entering Minister Li's platform once combat has begun, and ends on instance leave or a wipe. This timer has the same disclaimers that Normal Mode has.
 
 <b><i>In addition to all of Normal Mode's features,</b></i> this timer provides:
 
@@ -77,17 +78,15 @@ This is a <u>Multi-Phase timer</u>, activating when entering Minister Li's platf
 - Additional Warnings, detailing incoming mechanic sets.    
 - Different timings to adapt to Challenge Mode's changes.
 
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/B10-Default.png" width="30" height="30"> Harvest Temple</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/B10-Default.png" width="30" height="30"> Harvest Temple</h2>
 
 <h2>About</h2>
 
-This is a comprehensive <u>Multi-Phase, Hotkey timer</u>, activating on combat start, and ending on instance leave or a wipe. It provides notifications on boss attacks, boon and void pool applications, markers for attack indication, and much more. It's designed to provide non-group specific information so it can be run alongside any additional user-created timer packs for void pool drop locations, spread locations, portal locations, etc.    
+This is a comprehensive <u>Hotkey timer</u>, activating on combat start, and ending on instance leave or a wipe. It provides notifications on boss attacks, boon and void pool applications, markers for attack indication, and much more. It's designed to provide non-group specific information so it can be run alongside any additional user-created timer packs for void pool drop locations, spread locations, portal locations, etc.    
 
 The timer properly transitions through phases when you use the hotkey when a Heart has been purified, and when a Dragon dies (in other words, when a phase finishes).    
 
-The timer enforces a 0.5s grace period (meaning you have 0.5s to activate the hotkey when a Heart is purified and when a Dragon dies).
-
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/Dragon%20Orb%20Spawns.png" width="20" height="20"> Purifications</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/Dragon%20Orb%20Spawns.png" width="20" height="20"> Purifications</h2>
 
 <h4>Purification 1/2/3</h4>
 
@@ -104,7 +103,7 @@ The timer enforces a 0.5s grace period (meaning you have 0.5s to activate the ho
 - Where the Void Goliath and Obliterator spawn.    
 - Markers for Soo-Won P2's first green set.
 
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/D1-Void%20Pool.png" width="20" height="20"> Jormag</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/D1-Void%20Pool.png" width="20" height="20"> Jormag</h2>
 
 - When Jormag Spawns.    
 - When the 'Share the Void' mechanic happens and how long it lasts.    
@@ -116,7 +115,7 @@ The timer enforces a 0.5s grace period (meaning you have 0.5s to activate the ho
 - Markers for Share the Void green circles before they spawn, and where the second green set is when the first is active.    
 - Markers for how close you can get to the center orb for Void Pools, Spread, and Share the Void before being overtaken.
 
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/D2-Void%20Pool.png" width="20" height="20"> Primordus</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/D2-Void%20Pool.png" width="20" height="20"> Primordus</h2>
 
 - When Primordus Spawns.    
 - When the 'Share the Void' mechanic happens and how long it lasts.    
@@ -128,7 +127,7 @@ The timer enforces a 0.5s grace period (meaning you have 0.5s to activate the ho
 - Markers for how close you can get to the center orb for Void Pools, Spread, and Share the Void before being overtaken.    
 - A Lava Slam animation that slowly becomes more opaque as the attack nears, disappearing when the attack actually happens.
 
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/D3-Void%20Pool.png" width="20" height="20"> Kralkatorrik</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/D3-Void%20Pool.png" width="20" height="20"> Kralkatorrik</h2>
 
 - When Kralkatorrik Spawns.    
 - When 'Void Pools' are applied and how long until they drop.    
@@ -136,7 +135,7 @@ The timer enforces a 0.5s grace period (meaning you have 0.5s to activate the ho
 - When 'Crystal Barrages' happen and how long they last.    
 - Markers for how close you can get to the center orb for Void Pools before being overtaken.
 
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/D4-Void%20Pool.png" width="20" height="20"> Mordremoth</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/D4-Void%20Pool.png" width="20" height="20"> Mordremoth</h2>
 
 - When Mordremoth Spawns.    
 - When the 'Spread' mechanic happens and how long it lasts.    
@@ -146,7 +145,7 @@ The timer enforces a 0.5s grace period (meaning you have 0.5s to activate the ho
 - Markers for how close you can get to the center orb for Void Pools and Spread before being overtaken.    
 - Markers for each Poison Roar impact location in further advance than what the game provides, disappearing when the in-game circles appear.
 
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/D5-Void%20Pool.png" width="20" height="20"> Zhaitan</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/D5-Void%20Pool.png" width="20" height="20"> Zhaitan</h2>
 
 - When Zhaitan Spawns.    
 - When the 'Share the Void' mechanic happens and how long it lasts.    
@@ -160,7 +159,7 @@ The timer enforces a 0.5s grace period (meaning you have 0.5s to activate the ho
 - Markers for how close you can get to the center orb for Void Pools, Spread, and Share the Void before being overtaken.    
 - Markers for each Putrid Deluge impact location in further advance than what the game provides, disappearing when the in-game circles appear.
 
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B10/D1-Void%20Pool.png" width="20" height="20"> Soo-Won</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B10/D1-Void%20Pool.png" width="20" height="20"> Soo-Won</h2>
 
 - When Soo-Won Spawns.    
 - When the 'Share the Void' mechanic happens and how long it lasts.    
@@ -184,7 +183,7 @@ The timer enforces a 0.5s grace period (meaning you have 0.5s to activate the ho
 
 > "Why do I have to press a hotkey to swap between phases? Can't that be automated?"    
 
-The Timer Module currently does not support the ArcDPS bridge addon, and as such the only method to have a comprehensive timer like this is via a hotkey. Even with bridge support, all 'real-time' information is delayed by ~3-5s, and doesn't provide a lot of useful information. It is possible in the long-term, but it would remove/reduce the initial Dragonvoid spawn/boon applications and remove the time until the Void Amalgamate's projectiles spawn, even though the benefits of automating the timer outweigh those downsides.
+The Timer Module currently does not support the ArcDPS bridge addon, and as such the only method to have a comprehensive timer like this is via a hotkey. Even with bridge support, all 'real-time' information is delayed by ~3-5s, and doesn't provide a lot of useful information. It may be possible in the long-term, but it would remove/reduce the initial Dragonvoid spawn/boon applications and remove the time until the Void Amalgamate's projectiles spawn, even though the benefits of automating the timer outweigh those downsides.
 
 > "I would like to remove some notifications, such as when the Dragonvoid gets boons. How can I do that?"    
 
@@ -197,10 +196,6 @@ Currently there is no easy way of doing this. If there is enough demand I can sp
 <b>4.)</b> Reload Blish HUD, and you're done.    
 
 If you have trouble, let me know and we'll get it sorted out.
-
-> "Why is there a grace period?"    
-
-All hotkey timers have a grace period. It is enforced because you can't know the exact moment a Heart is purified, or when the Dragonvoid dies, and not enforcing a grace period means all notifications are guaranteed to be behind what actually happens in-game. Considering there are a bunch of mechanical markers as well (that go away when the in-game ones appear), that guaranteed visual clutter is bad. I found that it's better to be slightly early rather than late.
 
 > "X mechanic has a wrong name / X mechanic has a wrong timing"    
 
@@ -224,7 +219,7 @@ The timer resets in a small circle at the spot where you 'retry from checkpoint'
 <b>3.5.)</b> <i>Optional: Re-zip all the timers and the `/data` folder.</i>    
 <b>4.)</b> Reload Blish HUD, and you're done.    
 
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/data/Strikes/B11/B11-Default.png" width="30" height="30"> Old Lion's Court: Challenge Mode</h2>
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B11/B11-Default.png" width="30" height="30"> Old Lion's Court: Challenge Mode</h2>
 
 This is a <u>Multi-Phase, Hotkey timer</u>, activating on combat start, and ending on instance leave, a wipe, or pressing the hotkey again when out of combat. 
 
@@ -237,3 +232,15 @@ This timer properly transitions through the 3 phases of Challenge Mode by activa
 - Markers denoting the spawn locations of Knights after the Breakbar Puzzle for Phases 2 and 3.
 - Warnings for when Breakbar Watchknights will spawn during each phase.
 - Warnings for how long you have to Break each Knight / Be in the safe zone.
+
+<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Strikes/B13/Cerus.png" width="30" height="30"> The Temple of Febe: Challenge Mode</h2>
+
+This is a <u>Hotkey timer</u>, activating on combat start, and ending on instance leave, a wipe, or pressing the hotkey again when out of combat.
+
+This timer properly transition through the 4 phases of Challenge Mode by activating the hotkey when the 80%/50% split phases have been completed, and when 10%'s breakbar has been broken.  
+
+- Warnings for all of Cerus's attacks; both before they happen and their durations.  
+- Warnings for all of Cerus's Embodiments attacks; both before they happen and their durations.  
+- Markers displaying the mechanical warning arrow from the Mini Envy when it's about to spawn.  
+- Markers displaying a circle AoE for Mini Rage when it's about to spawn.  
+- Text to Speech for all relevant mechanics before they happen (and at the moment you would be tethered for Malicious Shadow spawns).  
