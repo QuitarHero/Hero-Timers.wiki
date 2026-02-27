@@ -24,10 +24,10 @@ Please be advised: This page is a Work in Progress and should not be statically 
 <!-- ========== SABETHA THE SABOTEUR ========== -->
 <h3><img src="https://raw.githubusercontent.com/QuitarHero/Hero-Timers/refs/heads/main/timers/Assets/Raids/Sabetha.png" width="24" height="24" > Sabetha the Saboteur</h3>
 
-<h4>All Cannons</h4>
+<a name="allcannons"><h4>All Cannons</h4></a>
 
 This is an <u>Automatic</u> timer that automatically activates on combat start, requires no hotkeys, and finishes when leaving the instance, wipe to Sabetha, or when entering the post-fight bridge to the prisoner area (where the ley-rift would be). It will continue to display its information even after being defeated. It displays the following:    
-- An initial alert indicating that the All Cannons timer is active. This displays for 4 seconds.<sup id="w1b3r1">[[1]](#w1b3f1)</sup>    
+- An initial alert indicating that the All Cannons timer is active. This displays for 4 seconds.<sup>[[1]](#w1b3f1)</sup>    
 - A warning showing where to throw [Sapper Bombs](https://wiki.guildwars2.com/wiki/Sapper_Bomb, "Sapper Bomb (Special Action Key)") throughout the fight. The warning lasts until `XX:26` and `XX:56` on the enrage timer (or 4 seconds after the [Cannon](https://wiki.guildwars2.com/wiki/South_Cannon, "Cannon") spawns; 34 second duration at the start and 27 second duration for all other cannons).    
 - An alert indicating when to throw a Sapper Bomb in the specified direction. This will display for 3 seconds after its subsequent warning completes.    
 
@@ -220,4 +220,4 @@ These are <u>Automatic Timers</u>, activating when entering the Lamp for the fir
 
 <h2> References</h2>
 
-<b id="w1b3f1">1. </b> [^](#w1b3r1, "Jump up") Line 25 - [04-R_W1B3T99 - Sabetha (all).bhtimer](https://github.com/QuitarHero/Hero-Timers/blob/9f975eb5a843b1394be500642977ea59adb74a94/timers/04-R_W1B3T99%20-%20Sabetha%20(all).bhtimer#L25, "04-R_W1B3T99 - Sabetha (all).bhtimer - Line 25").
+<a name="w1b3f1"><b>1.</b></a> <sup><a>[^](#allcannons)</a></sup> Line 25 - [04-R_W1B3T99 - Sabetha (all).bhtimer](https://github.com/QuitarHero/Hero-Timers/blob/9f975eb5a843b1394be500642977ea59adb74a94/timers/04-R_W1B3T99%20-%20Sabetha%20(all).bhtimer#L25, "Line 25 - 04-R_W1B3T99 - Sabetha (all).bhtimer").
