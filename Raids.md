@@ -1,5 +1,7 @@
 <h1>Raid Features</h1>
 
+Please be advised: This page is a Work in Progress and should not be statically linked to nor referenced for correct and/or accurate information until this notice goes away.
+
 > <h3><b>Contents</b></h3>
 >    
 > 1. [Sabetha the Saboteur](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-sabetha-the-saboteur)    
@@ -16,26 +18,44 @@
 > 12. [Twin Largos](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-twin-largos)    
 > 13. [Qadim](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-qadim)    
 
-<!-- ==================== SABETHA THE SABOTEUR ================================================================= -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Sabetha.png" width="30" height="30" > Sabetha the Saboteur</h2>
+<!-- ==================== HEART OF THORNS ==================== -->
+<h2><img src="https://wiki.guildwars2.com/images/thumb/5/52/HoT_Texture_Centered_Trans.png/800px-HoT_Texture_Centered_Trans.png" width="30" height="30"> Heart of Thorns</h3>
 
-These are <u>Automatic timers</u>, activating on combat start, and ending on instance leave, a wipe, or when entering the post-fight bridge to the prisoner area.
+<!-- ========== SABETHA THE SABOTEUR ========== -->
+<h3><img src="https://raw.githubusercontent.com/QuitarHero/Hero-Timers/refs/heads/main/timers/Assets/Raids/Sabetha.png" width="24" height="24" > Sabetha the Saboteur</h3>
 
-<h3>All Cannons</h3>
+<h4>All Cannons</h4>
 
-- A Warning for each cannon location.    
-- An Alert to throw at the cannon launch pad.
+This is an <u>Automatic</u> timer that automatically activates on combat start, requires no hotkeys, and finishes when leaving the instance, wipe to Sabetha, or when entering the post-fight bridge to the prisoner area (where the ley-rift would be). It will continue to display its information even after being defeated. It displays the following:    
+- An initial alert indicating that the All Cannons timer is active. This displays for 4 seconds.<sup id="w1b3r1">[[1]](#w1b3f1)</sup>    
+- A warning showing where to throw [Sapper Bombs](https://wiki.guildwars2.com/wiki/Sapper_Bomb, "Sapper Bomb (Special Action Key)") throughout the fight. The warning lasts until `XX:26` and `XX:56` on the enrage timer (or 4 seconds after the [Cannon](https://wiki.guildwars2.com/wiki/South_Cannon, "Cannon") spawns; 34 second duration at the start and 27 second duration for all other cannons).    
+- An alert indicating when to throw a Sapper Bomb in the specified direction. This will display for 3 seconds after its subsequent warning completes.    
 
-<h3>Specific Cannons</h3>
+<h4>Specific Cannons</h4>
 
-- A Warning each cannon location, with a different colored warning for 1/3 and 2/4 cannons.
-- An Alert to go to the cannon launch pad.
-- A Trail leading to each relevant cannon location.
+<i>This refers to both the 1/3 Cannon and 2/4 Cannon timers.</i>
 
-<!-- ==================== SLOTHASOR ============================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Slothasor.png" width="30" height="30"> Slothasor</h2>
+This is an <u>Automatic</u> timer that automatically activates on combat start, requires no hotkeys, and finishes when leaving the instance, wipe to Sabetha, or when entering the post-fight bridge to the prisoner area (where the ley-rift would be). It will continue to display its information even after being defeated. It displays the following:    
+- An initial alert indicating that the 1/3 or 2/4 Cannon timer(s) are active. This displays for 4 seconds.    
+- A warning preparing the player to go to a relevant cannon launch platform. This preperation lasts until `XX:28` and `XX:58` on the enrage timer (or 2 seconds after the cannon spawns; 32 second duration at the start and 25 second duration for all other relevant cannons). $\color{#219e2a}{\textsf{These warnings are colored differently}}$ to non-relevant cannons.    
+- An alert indicating when to go to the relevant cannon launch pad. This will display for 5 seconds after its subsequent warning completes.    
+- A trail displaying a line from your position to the relevant cannon launch platform to go to. This will display for 5 seconds after its subsequent warning completes (the same timings as the alert).    
+- A warning showing where to throw Sapper Bombs for non-relevant cannons. The warning lasts until `XX:26` and `XX:56` on the enrage timer (or 4 seconds after the Cannon spawns). $\color{#714941}{\textsf{These warnings are colored differently}}$ to relevant cannons.    
+- An alert indicating when to throw a Sapper Bomb in the specified direction. This will display for 3 seconds after its subsequent warning completes.    
 
-This is an <u>Automatic timer</u>, activating when combat begins, and ending on instance leave, a wipe, or on player death.
+<h4><i>Notes</i></h4>
+
+- <i>For throwing Sapper Bombs to cannon launch platforms, I chose the timing for +4s after the cannon spawns because even though Bandit Sappers give Sapper Bombs within a few seconds after they spawn, they last for 5 seconds and are usually provided to players around the 3-5 second mark.</i>    
+- <i>For going to cannon launch platforms for 1/3 and 2/4 cannon timers, I chose +2s after the cannon spawns because going too early can easily lead to flamewall deaths - if not unintentional flak, and assuming 2-4 seconds to get to the cannon launch platform, it coincides well with the Sapper Bomb timings in all 3 timers.</i>    
+
+<!-- ========== SLOTHASOR ========== -->
+<h3><img src="https://raw.githubusercontent.com/QuitarHero/Hero-Timers/main/timers/Assets/Raids/Slothasor.png" width="24" height="24"> Slothasor</h3>
+
+<h4>Global Mechanics</h4>
+
+This is an <i>Automatic</i> timer that automatically activates on combat start, requires no hotkeys, and finishes when leaving the instance, wipe to Slothasor, or taking the post-fight jumping mushroom. It will continue to display its information even after being defeated. It displays the following:    
+- An initial warning 
+
 
 - A Warning for each edible mushroom spawn.    
 - An Alert when an edible mushroom has spawned.    
@@ -197,3 +217,7 @@ These are <u>Automatic Timers</u>, activating when entering the Lamp for the fir
 
 - Warnings for the time until the next breakbar.    
 - Markers for the best path through the Lamp maze for each phase.
+
+<h2> References</h2>
+
+<b id="w1b3f1">1. </b> [^](#w1b3r1, "Jump up") Line 25 - [04-R_W1B3T99 - Sabetha (all).bhtimer](https://github.com/QuitarHero/Hero-Timers/blob/9f975eb5a843b1394be500642977ea59adb74a94/timers/04-R_W1B3T99%20-%20Sabetha%20(all).bhtimer#L25, "04-R_W1B3T99 - Sabetha (all).bhtimer - Line 25").
