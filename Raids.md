@@ -1,135 +1,13 @@
 <h1>Raid Features</h1>
 
+Please be advised: This page is a Work in Progress and should not be statically linked to nor referenced for correct and/or accurate information until this notice goes away.
+
 > <h3><b>Contents</b></h3>
->    
-> 1. [Sabetha the Saboteur](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-sabetha-the-saboteur)    
-> 2. [Slothasor](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-slothasor)    
-> 3. [Bandit Trio](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-bandit-trio)    
-> 4. [Matthias](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-matthias)    
-> 5. [Xera](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-xera)    
-> 6. [Cairn the Indomitable](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-cairn-the-indomitable)    
-> 7. [Mursaat Overseer](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-mursaat-overseer)    
-> 8. [Samarog](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-samarog)    
-> 9. [Deimos](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-deimos)    
+> 
 > 10. [Soulless Horror](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-soulless-horror)    
 > 11. [Dhuum](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-dhuum)    
 > 12. [Twin Largos](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-twin-largos)    
 > 13. [Qadim](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-qadim)    
-
-<!-- ==================== SABETHA THE SABOTEUR ================================================================= -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Sabetha.png" width="30" height="30" > Sabetha the Saboteur</h2>
-
-These are <u>Automatic timers</u>, activating on combat start, and ending on instance leave, a wipe, or when entering the post-fight bridge to the prisoner area.
-
-<h3>All Cannons</h3>
-
-- A Warning for each cannon location.    
-- An Alert to throw at the cannon launch pad.
-
-<h3>Specific Cannons</h3>
-
-- A Warning each cannon location, with a different colored warning for 1/3 and 2/4 cannons.
-- An Alert to go to the cannon launch pad.
-- A Trail leading to each relevant cannon location.
-
-<!-- ==================== SLOTHASOR ============================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Slothasor.png" width="30" height="30"> Slothasor</h2>
-
-This is an <u>Automatic timer</u>, activating when combat begins, and ending on instance leave, a wipe, or on player death.
-
-- A Warning for each edible mushroom spawn.    
-- An Alert when an edible mushroom has spawned.    
-- Warnings for Slubling spawns.    
-- Warnings for Volatile Poison.    
-- Alerts when someone has Volatile Poison.
-
-<!-- ==================== BANDIT TRIO ============================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Narella.png" width="30" height="30"> Bandit Trio</h2>
-
-This is an <u>Automatic timer</u>, activating when combat begins, and ending on instance leave, a wipe, or player death.
-
-- A Warning for each Boss spawn.    
-- Warnings when Bandit Saboteurs spawn.    
-- Warnings for Mortars.
-
-<!-- ==================== MATTHIAS ============================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Matthias.png" width="30" height="30"> Matthias</h2>
-
-This is an <u>Automatic timer</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving Matt's arena.
-
-- Warnings for Corruption applications.    
-- An Alert for Corrupted individuals to "Move" off group.
-- Warnings for the first 4 Sacrifices:
-  - Warnings for when the next Sacrifice will happen.
-  - Warnings for the time when Sacrifice is picked until Sacrificed.
-  - Warnings for how long you have to free the Sacrifice.
-
-<!-- ==================== XERA ================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Xera.png" width="30" height="30"> Xera</h2>
-
-This is an <u>Automatic timer</u>, activating when combat begins and entering Xera's large middle platform, and ending on instance leave, a wipe, or falling too far down.
-
-- Warnings for Gravity Wells.    
-- An Alert to move out of the Gravity Well beforehand.
-- Markers for Gravity Wells and where it's safe.    
-- Warnings for Laser spawns and it's duration.    
-  \*In Phase 1, if the laser is interrupted by reaching 75% either before or after it's spawned, the timer will be inaccurate. This does not affect Phase 2.
-- Markers for tanking locations.    
-  \*Since tanking locations vary depending on the group's breakbar speed, these may become inaccurate over time.
-
-<!-- ==================== CAIRN THE INDOMITABLE ====================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Cairn.png" width="30" height="30"> Cairn the Indomitable</h2>
-
-This is an <u>Automatic timer</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena.
-
-- Warnings for each agony application.    
-- Warnings for how long each agony lasts.
-
-<!-- ==================== MURSAAT OVERSEER ====================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/MO.png" width="30" height="30"> Mursaat Overseer</h2>
-
-These are <u>Automatic timers</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena.
-
-<h3>Dispel</h3>
-
-- A warning for the next Shield to dispel.    
-- An Alert when it's time to Dispel.
-
-<h3>Challenge Mode</h3>
-
-- A Warning for Blue Square spawns.    
-- An Alert to move into your Blue Square.
-
-<!-- ==================== SAMAROG ====================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Samarog.png" width="30" height="30"> Samarog</h2>
-
-This is an <u>Automatic timer</u>, activating when combat begins, and ending on instance leave, a wipe, or leaving the arena (<i>there is a bit of wiggle room for timers to persist if thrown into the instant-kill spikes</i>).
-
-<h3>Challenge Mode</h3>
-
-- Warnings for each of the 12 Spear Spawns.    
-- Markers for the next Spear Spawn location.    
-- Warnings for each of the 10 Spear Returns.    
-- Warnings for each Inevitable Betrayal.
-
-<!-- ==================== DEIMOS ====================================================== -->
-<h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/Deimos.png" width="30" height="30"> Deimos</h2>
-
-These are <u>Hotkey timers</u>, which are activated by pressing their respective hotkeys, and end when you leave the instance, a wipe, or press their respective hotkeys again.
-
-<h3>Unnatural Signet</h3>
-
-Activate when Saul does his first Unnatural Signet (<i>Note: This assumes 0% Alacrity on Saul!</i>).
-
-- A Warning until Saul does his next Unnatural Signet.    
-- An Alert when the burst window is active.
-
-<h3>Oils</h3>
-
-Activate when Deimos reaches 60% health.
-
-- A Warning for each Oil spawn.    
-- An Alert when to move out of a spawned oil.
 
 <!-- ==================== SOULLESS HORROR ====================================================== -->
 <h2><img src="https://github.com/QuitarHero/Hero-Timers/blob/main/timers/Assets/Raids/SH.png" width="30" height="30"> Soulless Horror</h2>
@@ -197,3 +75,7 @@ These are <u>Automatic Timers</u>, activating when entering the Lamp for the fir
 
 - Warnings for the time until the next breakbar.    
 - Markers for the best path through the Lamp maze for each phase.
+
+<h2>Trivia</h2>
+
+Work in progress.
