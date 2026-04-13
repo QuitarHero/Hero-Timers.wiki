@@ -1,5 +1,6 @@
 - [**Home**](https://github.com/QuitarHero/Hero-Timers/wiki)<br>
-- [**Raids**](https://github.com/QuitarHero/Hero-Timers/wiki/Raids)<br>
+- [**Heart of Thorns' Raids**](https://github.com/QuitarHero/Hero-Timers/wiki/Heart-of-Thorns'-Raids)<br>
+- [**Path of Fire Raids**](https://github.com/QuitarHero/Hero-Timers/wiki/Path-of-Fire-Raids)<br>
 - [**Strikes**](https://github.com/QuitarHero/Hero-Timers/wiki/Strikes)<br>
 - [**Dungeons**](https://github.com/QuitarHero/Hero-Timers/wiki/Dungeons)<br>
 - [**Simulations**](https://github.com/QuitarHero/Hero-Timers/wiki/Simulations)
