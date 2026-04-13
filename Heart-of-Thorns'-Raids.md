@@ -1,3 +1,5 @@
+Please be advised: This page is a Work in Progress and should not be statically linked to nor referenced for correct and/or accurate information until this notice goes away.
+
 > <h3>Contents</h3>
 > 
 > 1. <b>[Sabetha the Saboteur](https://github.com/QuitarHero/Hero-Timers/wiki/Heart-of-Thorns'-Raids#-sabetha-the-saboteur)</b>    
@@ -17,21 +19,22 @@
 > 9. <b>[Trivia](https://github.com/QuitarHero/Hero-Timers/wiki/Heart-of-Thorns'-Raids#trivia)</b>    
 > 10. <b>[References](https://github.com/QuitarHero/Hero-Timers/wiki/Heart-of-Thorns'-Raids#references)</b>    
 
+
 <!-- ========== SABETHA THE SABOTEUR ========== -->
-<h3><img src="https://raw.githubusercontent.com/QuitarHero/Hero-Timers/refs/heads/main/timers/Assets/Raids/Sabetha.png" width="24" height="24" > Sabetha the Saboteur</h3>
+<h2><img src="https://raw.githubusercontent.com/QuitarHero/Hero-Timers/refs/heads/main/timers/Assets/Raids/W1B4-Sabetha.png" width="24" height="24" > Sabetha the Saboteur</h2>
 
-<a name="w1b3allcannons"><h4>All Cannons</h4></a>
+<a name="w1b3allcannons"><h3>All Cannons</h3></a>
 
-This is an <u>Automatic</u> timer that automatically activates on combat start, requires no hotkeys, and finishes when leaving the instance, wipe to [Sabetha](https://wiki.guildwars2.com/wiki/Sabetha_the_Saboteur "https://wiki.guildwars2.com/wiki/Sabetha_the_Saboteur"), or when entering the post-fight bridge to the prisoner area (where the [ley rift](https://wiki.guildwars2.com/wiki/Ley_Rift "https://wiki.guildwars2.com/wiki/Ley_Rift") would be). It will continue to display its information even after being defeated. It displays the following:    
+This is an <u>Automatic</u> timer that automatically activates on combat start and finishes when leaving the instance, wipe to [Sabetha](https://wiki.guildwars2.com/wiki/Sabetha_the_Saboteur "https://wiki.guildwars2.com/wiki/Sabetha_the_Saboteur"), or when entering the post-fight bridge to the prisoner area (where the [ley rift](https://wiki.guildwars2.com/wiki/Ley_Rift "https://wiki.guildwars2.com/wiki/Ley_Rift") would be). It will continue to display its information even after being defeated. It displays the following:    
 - An initial alert indicating that the All Cannons timer is active. This displays for 4 seconds.<sup>[[1]](#w1b3f1)</sup>    
 - A warning showing where to throw [Sapper Bombs](https://wiki.guildwars2.com/wiki/Sapper_Bomb "https://wiki.guildwars2.com/wiki/Sapper_Bomb") throughout the fight. The warning lasts until `XX:26` and `XX:56` on the enrage timer (or 4 seconds after the [Cannon](https://wiki.guildwars2.com/wiki/South_Cannon "https://wiki.guildwars2.com/wiki/South_Cannon") spawns; 34 second duration at the start and 27 second duration for all other cannons).    
     - An alert indicating when to throw a Sapper Bomb in the specified direction. This will display for 3 seconds after its subsequent warning completes.<sup>[[1]](#w1b3f1)</sup>    
 
-<a name="w1b3specificcannons"><h4>Specific Cannons</h4></a>
+<a name="w1b3specificcannons"><h3>Specific Cannons</h3></a>
 
 <i>This refers to both the 1/3 Cannon and 2/4 Cannon timers.</i>
 
-This is an <u>Automatic</u> timer that automatically activates on combat start, requires no hotkeys, and finishes when leaving the instance, wipe to Sabetha, or when entering the post-fight bridge to the prisoner area (where the ley-rift would be). It will continue to display its information even after being defeated. It displays the following:    
+This is an <u>Automatic</u> timer that automatically activates on combat start and finishes when leaving the instance, wipe to Sabetha, or when entering the post-fight bridge to the prisoner area (where the ley-rift would be). It will continue to display its information even after being defeated. It displays the following:    
 - An initial alert indicating that the 1/3 or 2/4 Cannon timer(s) are active. This displays for 4 seconds.<sup>[[2]](#w1b3f2)</sup>    
 - A warning preparing the player to go to a relevant cannon launch platform. This preperation lasts until `XX:28` and `XX:58` on the enrage timer (or 2 seconds after the cannon spawns; 28 second duration at the start and 25 second duration for all other relevant cannons). $\color{#219e2a}{\textsf{These warnings are colored differently}}$ to non-relevant cannons.    
     - An alert indicating when to go to the relevant cannon launch pad. This will display for 5 seconds after its subsequent warning completes.<sup>[[2]](#w1b3f2)</sup>    
@@ -46,11 +49,11 @@ This is an <u>Automatic</u> timer that automatically activates on combat start, 
 
 
 <!-- ========== SLOTHASOR ========== -->
-<h3><img src="https://raw.githubusercontent.com/QuitarHero/Hero-Timers/main/timers/Assets/Raids/Slothasor.png" width="24" height="24"> Slothasor</h3>
+<h2><img src="https://raw.githubusercontent.com/QuitarHero/Hero-Timers/refs/heads/main/timers/Assets/Raids/W2B1-Slothasor.png" width="24" height="24"> Slothasor</h2>
 
-<a name="w2b1globalmechanics"><h4>Global Mechanics</h4></a>
+<a name="w2b1globalmechanics"><h3>Global Mechanics</h3></a>
 
-This is an <u>Automatic</u> timer that automatically activates on combat start, requires no hotkeys, and finishes when leaving the instance, wipe to [Slothasor](https://wiki.guildwars2.com/wiki/Slothasor "https://wiki.guildwars2.com/wiki/Slothasor"), or taking the post-fight jumping mushroom. It will continue to display its information even after being defeated. It displays the following:    
+This is an <u>Automatic</u> timer that automatically activates on combat start and finishes when leaving the instance, wipe to [Slothasor](https://wiki.guildwars2.com/wiki/Slothasor "https://wiki.guildwars2.com/wiki/Slothasor"), or taking the post-fight jumping mushroom. It will continue to display its information even after being defeated. It displays the following:    
 - An initial alert indicating that the Global Mechanics timer is active. This displays for 4 seconds.<sup>[[5]](#w2b1f1)</sup>    
 - A warning before each [imbued mushroom](https://wiki.guildwars2.com/wiki/Imbued_Mushroom "https://wiki.guildwars2.com/wiki/Imbued_Mushroom") spawn. The first warning lasts 46 seconds and all subsequent warnings last 45 seconds.<sup>[[5]](#w2b1f1)</sup>    
 - An alert indicating when an imbued mushroom has spawned. This will display for 5 seconds after its subsequent warning completes.    
@@ -60,12 +63,12 @@ This is an <u>Automatic</u> timer that automatically activates on combat start, 
 - An alert when Volatile Poison has been applied to a player, saying: "Poison off group!" This alert lasts for 8 seconds.<sup>[[5]](#w2b1f1)</sup>    
 
 
-<!-- ==================== BANDIT TRIO ============================================================== -->
-<h2><img src="https://raw.githubusercontent.com/QuitarHero/Hero-Timers/refs/heads/main/timers/Assets/Raids/Narella.png" width="24" height="24"> Bandit Trio</h2>
+<!-- ========== BANDIT TRIO ========== -->
+<h4><img src="https://raw.githubusercontent.com/QuitarHero/Hero-Timers/refs/heads/main/timers/Assets/Raids/W2B2-Narella.png" width="24" height="24"> Bandit Trio</h4>
 
-<a name="w2b2globalmechanics"><h4>Global Mechanics</h4></a>
+<a name="w2b2globalmechanics"><h3>Global Mechanics</h3></a>
 
-This is an <u>Automatic</u> timer that automatically activates on combat start, requires no hotkeys, and finishes when leaving the instance, fail to [protect the cage](https://wiki.guildwars2.com/wiki/Protect_the_caged_prisoners "https://wiki.guildwars2.com/wiki/Protect_the_caged_prisoners"), on player death, and getting out-of-combat. It will <i>not</i> continue to display its information after being defeated. Due to the nature of the environment and the limitations of the Timers Module, it is highly likely that the timer will activate before the encounter begins. It displays the following:    
+This is an <u>Automatic</u> timer that automatically activates on combat start and finishes when leaving the instance, fail to [protect the cage](https://wiki.guildwars2.com/wiki/Protect_the_caged_prisoners "https://wiki.guildwars2.com/wiki/Protect_the_caged_prisoners"), on player death, and getting out-of-combat. It will <i>not</i> continue to display its information after being defeated. Due to the nature of the environment and the limitations of the Timers Module, it is highly likely that the timer will activate before the encounter begins. It displays the following:    
 - An initial alert indicating that the Global Mechanics timer is active. This displays for 4 seconds.<sup>[[6]](#w2b2f1)</sup>    
 - A warning before each [Bandit Boss](https://wiki.guildwars2.com/wiki/Salvation_Pass#Arena_(Prison_Camp) "https://wiki.guildwars2.com/wiki/Salvation_Pass#Arena_(Prison_Camp)") spawn. The first warning lasts 126 seconds and the other two last 95 seconds.<sup>[[6]](#w2b2f1)</sup>    
 - A warning for each [Bandit Saboteur](https://wiki.guildwars2.com/wiki/Bandit_Saboteur_(Forsaken_Thicket) "https://wiki.guildwars2.com/wiki/Bandit_Saboteur_(Forsaken_Thicket)") spawn. The first warning is 155 seconds (2 minutes 35 seconds) into the fight with the remaining warnings starting at the 308 second mark and every 31 seconds afterwards, with warning durations at at 25 / 33 / 31 seconds respectively.<sup>[[6]](#w2b2f1)</sup>    
@@ -73,11 +76,11 @@ This is an <u>Automatic</u> timer that automatically activates on combat start, 
 
 
 <!-- ========== MATTHIAS ========== -->
-<h2><img src="https://raw.githubusercontent.com/QuitarHero/Hero-Timers/refs/heads/main/timers/Assets/Raids/Matthias.png" width="24" height="24"> Matthias</h2>
+<h2><img src="https://raw.githubusercontent.com/QuitarHero/Hero-Timers/refs/heads/main/timers/Assets/Raids/W2B3-Matthias.png" width="24" height="24"> Matthias</h2>
 
-<a name="w2b3globalmechanics"><h4>Global Mechanics</h4></a>
+<a name="w2b3globalmechanics"><h3>Global Mechanics</h3></a>
 
-This is an <u>Automatic</u> timer that automatically activates on combat start, requires no hotkeys, and finishes when leaving the instance, wipe to [Matthias](https://wiki.guildwars2.com/wiki/Matthias_Gabrel "https://wiki.guildwars2.com/wiki/Matthias_Gabrel"), or leaving Matthias' arena. It will continue to display its information after being defeated. It displays the following:    
+This is an <u>Automatic</u> timer that automatically activates on combat start and finishes when leaving the instance, wipe to [Matthias](https://wiki.guildwars2.com/wiki/Matthias_Gabrel "https://wiki.guildwars2.com/wiki/Matthias_Gabrel"), or leaving Matthias' arena. It will continue to display its information after being defeated. It displays the following:    
 - An initial alert indicating that the Global Mechanics timer is active. This displays for 4 seconds.<sup>[[7]](#w2b3f1)</sup>    
 - A warning before each [Corruption](https://wiki.guildwars2.com/wiki/Corruption_(Matthias_Gabrel_skill) "https://wiki.guildwars2.com/wiki/Corruption_(Matthias_Gabrel_skill)") application. The first warning lasts 5 seconds and all subsequent ones last 27 seconds.    
     - Additionally, an alert will display after its warning saying: "Move." This alert will persist for 3 seconds.<sup>[[7]](#w2b3f1)</sup>    
@@ -86,12 +89,12 @@ This is an <u>Automatic</u> timer that automatically activates on combat start, 
     - A 'Sacrifice' warning will display when a player is ready to be sacrificed. This warning will display for the 10 second duration.<sup>[[7]](#w2b3f1)</sup>    
 
 
-<!-- ==================== XERA ================================================== -->
+<!-- ========== XERA ========== -->
 <h2><img src="https://raw.githubusercontent.com/QuitarHero/Hero-Timers/refs/heads/main/timers/Assets/Raids/Xera.png" width="24" height="24"> Xera</h2>
 
-<a name="w3b3globalmechanics"><h4>Global Mechanics</h4></a>
+<a name="w3b3globalmechanics"><h3>Global Mechanics</h3></a>
 
-This is an <u>Automatic</u> timer that automatically activates on combat start, requires no hotkeys, and finishes when leaving the instance, wipe to [Xera](https://wiki.guildwars2.com/wiki/Xera "https://wiki.guildwars2.com/wiki/Xera"), or moving too far from the encounter area (e.g. falling down). This timer relies on the natural movement of the encounter to function; as an example, if a player with the timer active becomes defeated during the [50% Gliding Phase](https://wiki.guildwars2.com/wiki/Stronghold_of_the_Faithful#Xera "https://wiki.guildwars2.com/wiki/Stronghold_of_the_Faithful#Xera"), the timer will not progress to the 2nd phase of the encounter due to being unable to re-enter Xera's center platform.<sup>[[8]](#w3b3f1)</sup> Due to how the timer functions and where players teleport to upon being defeated, it will not display its information after being defeated. It displays the following:    
+This is an <u>Automatic</u> timer that automatically activates on combat start and finishes when leaving the instance, wipe to [Xera](https://wiki.guildwars2.com/wiki/Xera "https://wiki.guildwars2.com/wiki/Xera"), or moving too far from the encounter area (e.g. falling down). This timer relies on the natural movement of the encounter to function; as an example, if a player with the timer active becomes defeated during the [50% Gliding Phase](https://wiki.guildwars2.com/wiki/Stronghold_of_the_Faithful#Xera "https://wiki.guildwars2.com/wiki/Stronghold_of_the_Faithful#Xera"), the timer will not progress to the 2nd phase of the encounter due to being unable to re-enter Xera's center platform.<sup>[[8]](#w3b3f1)</sup> Due to how the timer functions and where players teleport to upon being defeated, it will not display its information after being defeated. It displays the following:    
 - An initial alert indicating that the Global Mechanics timer is active. This displays for 4 seconds and for both of Xera's phases.<sup>[[8]](#w3b3f1)</sup>    
 - A warning before each [Gravity Well](https://wiki.guildwars2.com/wiki/Gravity_Well "https://wiki.guildwars2.com/wiki/Gravity_Well") <sup>[[Change?]](#w3b3f3)</sup> spawns for both phases. During phase 1 warnings last for 15 seconds on a 30 second interval, while in phase 2 warnings last for 10 seconds on a 25 second interval.    
     - An alert will additionally display for 3 seconds when its subsequent warning completes, saying: "Move."<sup>[[8]](#w3b3f1)</sup>    
@@ -104,54 +107,58 @@ This is an <u>Automatic</u> timer that automatically activates on combat start, 
     - <i>Considering that bloodstone shards spawn significantly quicker while Xera's breakbar is active - and how groups have variable breaking speeds - these markers may become unreliable over time.<sup>[[citation needed]](#w3b3f2)</sup></i>    
 
 
-<!-- ==================== CAIRN THE INDOMITABLE ====================================================== -->
+<!-- ========== CAIRN THE INDOMITABLE ========== -->
 <h2><img src="https://raw.githubusercontent.com/QuitarHero/Hero-Timers/refs/heads/main/timers/Assets/Raids/Cairn.png" width="24" height="24"> Cairn the Indomitable</h2>
 
-<a name="w4b1allagony"><h4>All Agony</h4></a>
+<a name="w4b1allagony"><h3>All Agony</h3></a>
 
-This is an <u>Automatic</u> timer that automatically activates on combat start, requires no hotkeys, and finishes when leaving the instance, wipe to [Cairn](https://wiki.guildwars2.com/wiki/Cairn_the_Indomitable "https://wiki.guildwars2.com/wiki/Cairn_the_Indomitable"), or moving too far from the encounter arena (e.g. falling off). It will continue to display its information even after being defeated. It displays the following:    
+This is an <u>Automatic</u> timer that automatically activates on combat start and finishes when leaving the instance, wipe to [Cairn](https://wiki.guildwars2.com/wiki/Cairn_the_Indomitable "https://wiki.guildwars2.com/wiki/Cairn_the_Indomitable"), or moving too far from the encounter arena (e.g. falling off). It will continue to display its information even after being defeated. It displays the following:    
 - An initial alert indicating that the All Agony timer is active. This displays for 4 seconds.<sup>[[10]](#w4b1f1)</sup>    
 - A warning before each [agony](https://wiki.guildwars2.com/wiki/Shared_Agony_(skill) "https://wiki.guildwars2.com/wiki/Shared_Agony_(skill)") application. The timer assumes the group is intentionally baiting agony and not trying to avoid it entirely.<sup>[[citation needed]](#w4b1f2)</sup> The first warning lasts for 18 seconds and all subsequent warnings last for 20 seconds.<sup>[[10]](#w4b1f1)</sup>    
 - A warning displaying the full duration of each applied agony. All of these warnings last 60 seconds.<sup>[[10]](#w4b1f1)</sup>    
 
 
-<!-- ==================== MURSAAT OVERSEER ====================================================== -->
+<!-- ========== MURSAAT OVERSEER ========== -->
 <h2><img src="https://raw.githubusercontent.com/QuitarHero/Hero-Timers/refs/heads/main/timers/Assets/Raids/MO.png" width="24" height="24"> Mursaat Overseer</h2>
 
-<a name="w4b2dispel"><h4>Dispel</h4></a>
+<a name="w4b2dispel"><h3>Dispel</h3></a>
 
-This is an <u>Automatic</u> timer that automatically activates on combat start, requires no hotkeys, and finishes when leaving the instance, wipe to [Mursaat Overseer](https://wiki.guildwars2.com/wiki/Mursaat_Overseer "https://wiki.guildwars2.com/wiki/Mursaat_Overseer"), or when leaving the arena. It will continue to display its information even after being defeated. It displays the following:    
+This is an <u>Automatic</u> timer that automatically activates on combat start and finishes when leaving the instance, wipe to [Mursaat Overseer](https://wiki.guildwars2.com/wiki/Mursaat_Overseer "https://wiki.guildwars2.com/wiki/Mursaat_Overseer"), or when leaving the arena. It will continue to display its information even after being defeated. It displays the following:    
 - An initial alert indicating that the [Dispel](https://wiki.guildwars2.com/wiki/Dispel "https://wiki.guildwars2.com/wiki/Dispel") timer is active. This displays for 4 seconds.<sup>[[12]](#w4b2f1)</sup>    
 - A warning before each [protective shield](https://wiki.guildwars2.com/wiki/Mursaat_Overseer%27s_Shield "https://wiki.guildwars2.com/wiki/Mursaat_Overseer%27s_Shield") application. The first warning lasts 10 seconds with all subsequent warnings lasting 20 seconds.    
     - An alert will display after its subsequent warning, saying: "Dispel now." This lasts for 5 seconds.<sup>[[12]](#w4b2f1)</sup>    
 
-<a name="w4b2challenge"><h4>Challenge Mode (Blues)</h4></a>
+<a name="w4b2challenge"><h3>Challenge Mode (Blues)</h3></a>
 
-This is an <u>Automatic</u> timer that automatically activates on combat start, requires no hotkeys, and finishes when leaving the instance, wipe to Mursaat Overseer, or when leaving the arena. It will continue to display its information even after being defeated. It displays the following:    
+This is an <u>Automatic</u> timer that automatically activates on combat start and finishes when leaving the instance, wipe to Mursaat Overseer, or when leaving the arena. It will continue to display its information even after being defeated. It displays the following:    
 - An initial alert indicating that the Challenge Mode timer is active. This displays for 4 seconds.<sup>[[13]](#w4b2f2)</sup>    
 - A warning indicating when tiles will [light up blue](https://wiki.guildwars2.com/wiki/File:MursaatStatueCM.png "https://wiki.guildwars2.com/wiki/File:MursaatStatueCM.png"). Each warning lasts for 26 seconds.    
     - An additional warning will display after its subsequent warning showing how long players have to move into their respective blue tiles, saying: "Move." This lasts for 4 seconds.<sup>[[13]](#w4b2f2)</sup>    
 
 
-<!-- ==================== DEIMOS ====================================================== -->
+<!-- ========== DEIMOS ========== -->
 <h2><img src="https://raw.githubusercontent.com/QuitarHero/Hero-Timers/refs/heads/main/timers/Assets/Raids/Deimos.png" width="24" height="24"> Deimos</h2>
 
-<a name="w4b4signet"><h4>Unnatural Signet</h4></a>
+<a name="w4b4signet"><h3>Unnatural Signet</h3></a>
 
 This is a <u>Hotkey</u> timer that does <i>not</i> automatically begin on combat start, uses 'Trigger Key 1,' and finishes when leaving the instance, wipe to [Deimos](https://wiki.guildwars2.com/wiki/Deimos "https://wiki.guildwars2.com/wiki/Deimos"), or by pressing the hotkey while out of combat. This timer only requires the player to activate their hotkey once when Saul uses his [Unnatural Signet](https://wiki.guildwars2.com/wiki/Unnatural_Signet "https://wiki.guildwars2.com/wiki/Unnatural_Signet") ability on Deimos for the first time; after that there is no need to press the hotkey again. This timer cannot easily receive <img src="https://wiki.guildwars2.com/images/4/4c/Alacrity.png" width="16" height="16"> [alacrity](https://wiki.guildwars2.com/wiki/Alacrity "https://wiki.guildwars2.com/wiki/Alacrity")</img> and as such assumes 0% alacrity on Saul. It displays the following:    
 - A warning displaying the full burst window from the Unnatural Signet. It begins on initial hotkey press, lasts for 10 seconds, and repeats every 60 seconds afterwards.<sup>[[14]](#w4b4f1)</sup>    
 - A warning (roughly) until Saul's next cast of Unnatural Signet. It lasts for 50 seconds and repeats every 60 seconds.<sup>[[14]](#w4b4f1)</sup>    
 
-<a name="w4b4rapiddecay"><h4>Rapid Decay (Oils)</h4></a>
+<a name="w4b4rapiddecay"><h3>Rapid Decay (Oils)</h3></a>
 
-This is a <u>Hotkey</u> timer that does <i>not</i> automatically begin on combat start, uses 'Trigger Key 0,' and finishes when leaving the instance, wipe to Deimos, or by pressing the hotkey while out of combat. This timer only requires the player to activate their hotkey once Deimos reaches 60% health; after that there's no need to press the hotkey again. It displays the following:    
+This is a <u>Hotkey</u> timer that does <i>not</i> automatically begin on combat start, uses 'Trigger Key 0,' and finishes when leaving the instance, wipe to Deimos, or by pressing the hotkey while out of combat. This timer requires the player to activate their hotkey when Deimos reaches 60% health; after that there's no need to press the hotkey again. It will continue to display its information even after being defeated. It displays the following:    
 - A warning for each [Rapid Decay](https://wiki.guildwars2.com/wiki/Rapid_Decay "https://wiki.guildwars2.com/wiki/Rapid_Decay") (Oil) spawn. It has a 12 second warning and an interval of 15 seconds.<sup>[[15]](#w4b4f2)</sup>    
 - A warning when the Rapid Decay AoE spawns for it's full spawn-in duration. It lasts for 3 seconds with an interval of 15 seconds, starting when the hotkey is first activated.<sup>[[15]](#w4b4f2)</sup>    
 
+
+<!-- ========== TRIVIA ========== -->
 <h2>Trivia</h2>
 
 Work in Progress
 
+
+<!-- ========== REFERENCES ========== -->
 <h2>References</h2>
 
 <a name="w1b3f1"><b>1.</b></a> <sup><a>[^](#w1b3allcannons)</a></sup> [04-R_W1B3T99 - Sabetha (all).bhtimer](https://github.com/QuitarHero/Hero-Timers/blob/main/timers/04-R_W1B3T99%20-%20Sabetha%20(all).bhtimer "https://github.com/QuitarHero/Hero-Timers/blob/main/timers/04-R_W1B3T99%20-%20Sabetha%20(all).bhtimer")    
