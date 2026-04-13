@@ -21,7 +21,7 @@ Please be advised: This page is a Work in Progress and should not be statically 
 
 
 <!-- ========== SABETHA THE SABOTEUR ========== -->
-<h2><img src="https://raw.githubusercontent.com/QuitarHero/Hero-Timers/refs/heads/main/timers/Assets/Raids/W1B4-Sabetha.png" width="24" height="24" > Sabetha the Saboteur</h2>
+<h2><img src="https://raw.githubusercontent.com/QuitarHero/Hero-Timers/refs/heads/main/timers/Assets/Raids/W1B4-Sabetha.png" width="24" height="24"/> Sabetha the Saboteur</h2>
 
 <a name="w1b3allcannons"><h3>All Cannons</h3></a>
 
