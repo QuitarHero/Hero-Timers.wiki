@@ -2,17 +2,19 @@ Please be advised: This page is a Work in Progress and should not be statically 
 
 > <h3>Contents</h3>
 > 
-> 1. <b>[Soulless Horror](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-soulless-horror)</b>    
-> 2. <b>[Dhuum](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-dhuum)</b>    
-> 2.1. [Marks, Spawns, and Afflictions]()    
-> 2.2. [All Greens]()    
-> 2.3. [Specific Greens]()    
-> 2.4. [Soul Shackles]()    
-> 2.5. [Messenger Spawns]()    
-> 3. <b>[Twin Largos](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-twin-largos)</b>    
-> 4. <b>[Qadim](https://github.com/QuitarHero/Hero-Timers/wiki/Raids#-qadim)</b>    
-> 4.1. [Lamp 1/2/3]()    
-> 4.2. [Lamp 3]()    
+> 1. <b>[Soulless Horror](https://github.com/QuitarHero/Hero-Timers/wiki/Path-of-Fire-Raids#-soulless-horror)</b>    
+> 2. <b>[Dhuum](https://github.com/QuitarHero/Hero-Timers/wiki/Path-of-Fire-Raids#-dhuum)</b>    
+> 2.1. [Marks, Spawns, and Afflictions](https://github.com/QuitarHero/Hero-Timers/wiki/Path-of-Fire-Raids#dhuum-marks-spawns-and-afflictions)    
+> 2.2. [All Greens](https://github.com/QuitarHero/Hero-Timers/wiki/Path-of-Fire-Raids#all-greens)    
+> 2.3. [Specific Greens](https://github.com/QuitarHero/Hero-Timers/wiki/Path-of-Fire-Raids#specific-greens)    
+> 2.4. [Soul Shackles](https://github.com/QuitarHero/Hero-Timers/wiki/Path-of-Fire-Raids#soul-shackles)    
+> 2.5. [Messenger Spawns](https://github.com/QuitarHero/Hero-Timers/wiki/Path-of-Fire-Raids#messenger-spawns)    
+> 3. <b>[Twin Largos](https://github.com/QuitarHero/Hero-Timers/wiki/Path-of-Fire-Raids#-twin-largos)</b>    
+> 4. <b>[Qadim](https://github.com/QuitarHero/Hero-Timers/wiki/Path-of-Fire-Raids#-qadim)</b>    
+> 4.1. [Lamp 1/2/3](https://github.com/QuitarHero/Hero-Timers/wiki/Path-of-Fire-Raids#lamp-123)    
+> 4.2. [Lamp 3](https://github.com/QuitarHero/Hero-Timers/wiki/Path-of-Fire-Raids#lamp-3)    
+> 5. <b>[Trivia](https://github.com/QuitarHero/Hero-Timers/wiki/Path-of-Fire-Raids#trivia)</b>    
+> 6. <b>[References](https://github.com/QuitarHero/Hero-Timers/wiki/Path-of-Fire-Raids#reference)</b>    
 
 
 <!-- ==================== SOULLESS HORROR ====================================================== -->
